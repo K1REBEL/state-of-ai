@@ -498,19 +498,20 @@ select:focus-visible {
 .chart-body {
   padding: 4px 16px 12px;
   flex: 1;
-  min-height: 310px;
   display: flex;
   flex-direction: column;
+  justify-content: center;
 }
 
 .chart-body-tall {
-  min-height: 410px;
+  min-height: 400px;
 }
 
 .echart-host {
   width: 100%;
-  flex: 1;
-  min-height: 300px;
+  flex: 0 0 auto;
+  position: relative;
+  overflow: hidden;
 }
 
 .chart-card-foot {

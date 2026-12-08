@@ -30,16 +30,27 @@ interface EChartProps {
 export function EChart({ option, height = 310, ariaLabel }: EChartProps) {
   const hostRef = useRef<HTMLDivElement | null>(null);
   const instanceRef = useRef<echarts.ECharts | null>(null);
+  const heightRef = useRef<number>(height);
 
   useEffect(() => {
     const el = hostRef.current;
     if (!el) return;
 
-    const chart = echarts.init(el, undefined, { renderer: 'canvas' });
+    const chart = echarts.init(el, undefined, {
+      renderer: 'canvas',
+      height: heightRef.current,
+    });
     instanceRef.current = chart;
 
-    const observer = new ResizeObserver(() => {
-      chart.resize();
+    let lastWidth = Math.round(el.clientWidth);
+
+    const observer = new ResizeObserver((entries) => {
+      const entry = entries[0];
+      const nextWidth = Math.round(entry ? entry.contentRect.width : el.clientWidth);
+      if (nextWidth > 0 && nextWidth !== lastWidth) {
+        lastWidth = nextWidth;
+        chart.resize({ width: nextWidth, height: heightRef.current });
+      }
     });
     observer.observe(el);
 
@@ -51,6 +62,17 @@ export function EChart({ option, height = 310, ariaLabel }: EChartProps) {
   }, []);
 
   useEffect(() => {
+    heightRef.current = height;
+    const chart = instanceRef.current;
+    const el = hostRef.current;
+    if (!chart || !el) return;
+    const width = Math.round(el.clientWidth);
+    if (width > 0) {
+      chart.resize({ width, height });
+    }
+  }, [height]);
+
+  useEffect(() => {
     const chart = instanceRef.current;
     if (!chart) return;
     chart.setOption(option, { notMerge: true, lazyUpdate: true });
@@ -60,7 +82,7 @@ export function EChart({ option, height = 310, ariaLabel }: EChartProps) {
     <div
       ref={hostRef}
       className="echart-host"
-      style={{ minHeight: `${height}px`, height: `${height}px` }}
+      style={{ height: `${height}px` }}
       role="img"
       aria-label={ariaLabel}
     />
