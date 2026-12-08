@@ -3,7 +3,7 @@ import type { EChartsCoreOption } from 'echarts/core';
 import { ChartCard } from '../components/ChartCard';
 import { EChart } from '../components/EChart';
 import type { ThemeMode, UsageData } from '../types/data';
-import { baseAxisText, baseTooltip, getChartPalette } from '../utils/chartTheme';
+import { baseAxisText, baseLegend, baseTooltip, getChartPalette } from '../utils/chartTheme';
 import {
   escapeHtml,
   formatCompactNumber,
@@ -121,14 +121,8 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 48, right: 20, top: 38, bottom: 42 },
-      legend: {
-        top: 0,
-        left: 0,
-        itemWidth: 10,
-        itemHeight: 10,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 48, right: 20, top: 44, bottom: 42 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'item',
@@ -202,14 +196,7 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
     return {
       animationDuration: 450,
       grid: { left: 46, right: 20, top: 44, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        icon: 'circle',
-        itemWidth: 8,
-        itemHeight: 8,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      legend: baseLegend(palette, { icon: 'circle', itemWidth: 8, itemHeight: 8 }),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',
@@ -287,13 +274,8 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 66, right: 20, top: 38, bottom: 42 },
-      legend: {
-        type: 'scroll',
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 66, right: 20, top: 44, bottom: 42 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'item',

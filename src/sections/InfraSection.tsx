@@ -3,7 +3,7 @@ import type { EChartsCoreOption } from 'echarts/core';
 import { ChartCard } from '../components/ChartCard';
 import { EChart } from '../components/EChart';
 import type { InfrastructureData, ThemeMode } from '../types/data';
-import { baseAxisText, baseTooltip, getChartPalette } from '../utils/chartTheme';
+import { baseAxisText, baseLegend, baseTooltip, getChartPalette } from '../utils/chartTheme';
 import { escapeHtml, formatCompactNumber } from '../utils/format';
 
 interface InfraSectionProps {
@@ -209,12 +209,8 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 52, right: 16, top: 40, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 52, right: 16, top: 44, bottom: 28 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',
@@ -281,12 +277,8 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 52, right: 16, top: 40, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 52, right: 16, top: 44, bottom: 28 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',
@@ -342,15 +334,8 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 48, right: 18, top: 42, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        icon: 'circle',
-        itemWidth: 8,
-        itemHeight: 8,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 48, right: 18, top: 44, bottom: 28 },
+      legend: baseLegend(palette, { icon: 'circle', itemWidth: 8, itemHeight: 8 }),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',

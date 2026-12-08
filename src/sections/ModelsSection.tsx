@@ -3,7 +3,7 @@ import type { EChartsCoreOption } from 'echarts/core';
 import { ChartCard } from '../components/ChartCard';
 import { EChart } from '../components/EChart';
 import type { ModelsData, ThemeMode } from '../types/data';
-import { baseAxisText, baseTooltip, getChartPalette } from '../utils/chartTheme';
+import { baseAxisText, baseLegend, baseTooltip, getChartPalette } from '../utils/chartTheme';
 import { escapeHtml, formatFlop, formatParams } from '../utils/format';
 
 interface ModelsSectionProps {
@@ -101,13 +101,7 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
     return {
       animationDuration: 500,
       grid: { left: 74, right: 24, top: 44, bottom: 34 },
-      legend: {
-        type: 'scroll',
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-        pageTextStyle: { color: palette.inkMuted, fontSize: 11 },
-      },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'item',
@@ -160,12 +154,8 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
     const rows = models.byYearRegion;
     return {
       animationDuration: 450,
-      grid: { left: 42, right: 16, top: 40, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 42, right: 16, top: 44, bottom: 28 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',
@@ -222,12 +212,8 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
 
     return {
       animationDuration: 450,
-      grid: { left: 42, right: 16, top: 40, bottom: 28 },
-      legend: {
-        top: 0,
-        left: 0,
-        textStyle: { color: palette.inkSecondary, fontSize: 11 },
-      },
+      grid: { left: 42, right: 16, top: 44, bottom: 28 },
+      legend: baseLegend(palette),
       tooltip: {
         ...baseTooltip(palette),
         trigger: 'axis',

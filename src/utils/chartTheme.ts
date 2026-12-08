@@ -92,3 +92,32 @@ export function baseAxisText(p: ChartThemePalette) {
     fontSize: 11,
   };
 }
+
+export function baseLegend(
+  p: ChartThemePalette,
+  overrides: Record<string, unknown> = {}
+) {
+  return {
+    type: 'scroll' as const,
+    top: 0,
+    left: 0,
+    right: 0,
+    itemWidth: 10,
+    itemHeight: 10,
+    itemGap: 10,
+    textStyle: {
+      color: p.inkSecondary,
+      fontFamily: "'Inter', sans-serif",
+      fontSize: 11,
+    },
+    pageIconSize: 10,
+    pageIconColor: p.inkSecondary,
+    pageIconInactiveColor: p.axisLine,
+    pageTextStyle: {
+      color: p.inkMuted,
+      fontFamily: "'JetBrains Mono', monospace",
+      fontSize: 10,
+    },
+    ...overrides,
+  };
+}
