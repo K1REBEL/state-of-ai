@@ -1,0 +1,79 @@
+/* ============================================================================
+ * state-of-ai.app — Editorial Data Journalism Design Tokens
+ * Warm alabaster light paper & slate-obsidian dark theme (colorblind-safe hues)
+ * ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Light Editorial Palette (Default) */
+  --bg-page: hsl(40, 24%, 96%);
+  --bg-surface: hsl(0, 0%, 100%);
+  --bg-surface-subtle: hsl(38, 20%, 93%);
+  --bg-surface-hover: hsl(38, 22%, 90%);
+  --bg-masthead: hsla(40, 24%, 96%, 0.97);
+
+  --ink-primary: hsl(218, 24%, 13%);
+  --ink-secondary: hsl(218, 13%, 36%);
+  --ink-muted: hsl(218, 10%, 50%);
+  --ink-inverse: hsl(40, 24%, 97%);
+
+  --border-subtle: hsl(36, 15%, 87%);
+  --border-strong: hsl(34, 14%, 76%);
+  --rule-editorial: hsl(218, 24%, 13%);
+
+  /* Accent & Categorical Data Palette */
+  --accent-primary: hsl(186, 68%, 31%);
+  --accent-primary-soft: hsla(186, 68%, 31%, 0.1);
+  --accent-vermilion: hsl(14, 72%, 47%);
+  --accent-cobalt: hsl(214, 64%, 42%);
+  --accent-ochre: hsl(38, 78%, 42%);
+  --accent-sage: hsl(152, 46%, 35%);
+  --accent-slate: hsl(215, 16%, 52%);
+
+  /* Elevation & Texture */
+  --shadow-card: 0 1px 2px hsla(218, 24%, 13%, 0.04), 0 6px 18px hsla(218, 24%, 13%, 0.03);
+  --shadow-card-hover: 0 2px 6px hsla(218, 24%, 13%, 0.06), 0 10px 26px hsla(218, 24%, 13%, 0.06);
+  --grain-opacity: 0.028;
+
+  /* Layout Metrics */
+  --container-max: 1320px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-med: 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme='dark'] {
+  --bg-page: hsl(218, 18%, 10%);
+  --bg-surface: hsl(218, 16%, 14%);
+  --bg-surface-subtle: hsl(218, 15%, 18%);
+  --bg-surface-hover: hsl(218, 14%, 22%);
+  --bg-masthead: hsla(218, 18%, 10%, 0.97);
+
+  --ink-primary: hsl(40, 18%, 92%);
+  --ink-secondary: hsl(216, 12%, 72%);
+  --ink-muted: hsl(216, 10%, 54%);
+  --ink-inverse: hsl(218, 18%, 10%);
+
+  --border-subtle: hsl(218, 14%, 22%);
+  --border-strong: hsl(218, 13%, 32%);
+  --rule-editorial: hsl(40, 18%, 85%);
+
+  /* Colorblind-safe warm/cool editorial accents (zero purple on dark) */
+  --accent-primary: hsl(184, 56%, 54%);
+  --accent-primary-soft: hsla(184, 56%, 54%, 0.14);
+  --accent-vermilion: hsl(15, 78%, 60%);
+  --accent-cobalt: hsl(210, 76%, 64%);
+  --accent-ochre: hsl(40, 82%, 58%);
+  --accent-sage: hsl(152, 50%, 54%);
+  --accent-slate: hsl(215, 14%, 64%);
+
+  --shadow-card: 0 1px 2px hsla(0, 0%, 0%, 0.24), 0 8px 20px hsla(0, 0%, 0%, 0.22);
+  --shadow-card-hover: 0 3px 10px hsla(0, 0%, 0%, 0.34), 0 14px 30px hsla(0, 0%, 0%, 0.28);
+  --grain-opacity: 0.032;
+}

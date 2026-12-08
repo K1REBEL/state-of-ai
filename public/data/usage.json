@@ -1,0 +1,6542 @@
+{
+  "genaiAdoption": {
+    "latestDate": "2026-03-31",
+    "countryCount": 148,
+    "medianSharePct": 14.9,
+    "topCountry": {
+      "country": "United Arab Emirates",
+      "code": "ARE",
+      "date": "2026-03-31",
+      "share": 70.1,
+      "gdpPerCapita": 69702,
+      "region": "Asia"
+    },
+    "countries": [
+      {
+        "country": "United Arab Emirates",
+        "code": "ARE",
+        "date": "2026-03-31",
+        "share": 70.1,
+        "gdpPerCapita": 69702,
+        "region": "Asia"
+      },
+      {
+        "country": "Singapore",
+        "code": "SGP",
+        "date": "2026-03-31",
+        "share": 63.4,
+        "gdpPerCapita": 139593,
+        "region": "Asia"
+      },
+      {
+        "country": "Norway",
+        "code": "NOR",
+        "date": "2026-03-31",
+        "share": 48.6,
+        "gdpPerCapita": 95173,
+        "region": "Europe"
+      },
+      {
+        "country": "Ireland",
+        "code": "IRL",
+        "date": "2026-03-31",
+        "share": 48.4,
+        "gdpPerCapita": 131338,
+        "region": "Europe"
+      },
+      {
+        "country": "France",
+        "code": "FRA",
+        "date": "2026-03-31",
+        "share": 47.8,
+        "gdpPerCapita": 55125,
+        "region": "Europe"
+      },
+      {
+        "country": "Spain",
+        "code": "ESP",
+        "date": "2026-03-31",
+        "share": 44.2,
+        "gdpPerCapita": 49318,
+        "region": "Europe"
+      },
+      {
+        "country": "New Zealand",
+        "code": "NZL",
+        "date": "2026-03-31",
+        "share": 43,
+        "gdpPerCapita": 48233,
+        "region": "Oceania"
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GBR",
+        "date": "2026-03-31",
+        "share": 42.2,
+        "gdpPerCapita": 53993,
+        "region": "Europe"
+      },
+      {
+        "country": "Netherlands",
+        "code": "NLD",
+        "date": "2026-03-31",
+        "share": 42.1,
+        "gdpPerCapita": 71378,
+        "region": "Europe"
+      },
+      {
+        "country": "Qatar",
+        "code": "QAT",
+        "date": "2026-03-31",
+        "share": 41.8,
+        "gdpPerCapita": 110136,
+        "region": "Asia"
+      },
+      {
+        "country": "Australia",
+        "code": "AUS",
+        "date": "2026-03-31",
+        "share": 39.5,
+        "gdpPerCapita": 60194,
+        "region": "Oceania"
+      },
+      {
+        "country": "Belgium",
+        "code": "BEL",
+        "date": "2026-03-31",
+        "share": 39,
+        "gdpPerCapita": 63488,
+        "region": "Europe"
+      },
+      {
+        "country": "Israel",
+        "code": "ISR",
+        "date": "2026-03-31",
+        "share": 38.1,
+        "gdpPerCapita": 48197,
+        "region": "Asia"
+      },
+      {
+        "country": "Switzerland",
+        "code": "CHE",
+        "date": "2026-03-31",
+        "share": 37.8,
+        "gdpPerCapita": 85732,
+        "region": "Europe"
+      },
+      {
+        "country": "Canada",
+        "code": "CAN",
+        "date": "2026-03-31",
+        "share": 37.3,
+        "gdpPerCapita": 57990,
+        "region": "North America"
+      },
+      {
+        "country": "South Korea",
+        "code": "KOR",
+        "date": "2026-03-31",
+        "share": 37.1,
+        "gdpPerCapita": 55697,
+        "region": "Asia"
+      },
+      {
+        "country": "Sweden",
+        "code": "SWE",
+        "date": "2026-03-31",
+        "share": 36.1,
+        "gdpPerCapita": 63362,
+        "region": "Europe"
+      },
+      {
+        "country": "Austria",
+        "code": "AUT",
+        "date": "2026-03-31",
+        "share": 34.1,
+        "gdpPerCapita": 63970,
+        "region": "Europe"
+      },
+      {
+        "country": "Hungary",
+        "code": "HUN",
+        "date": "2026-03-31",
+        "share": 32.2,
+        "gdpPerCapita": 41161,
+        "region": "Europe"
+      },
+      {
+        "country": "Taiwan",
+        "code": "TWN",
+        "date": "2026-03-31",
+        "share": 31.8,
+        "gdpPerCapita": null,
+        "region": "Asia"
+      },
+      {
+        "country": "United States",
+        "code": "USA",
+        "date": "2026-03-31",
+        "share": 31.3,
+        "gdpPerCapita": 76931,
+        "region": "North America"
+      },
+      {
+        "country": "Denmark",
+        "code": "DNK",
+        "date": "2026-03-31",
+        "share": 31.2,
+        "gdpPerCapita": 72723,
+        "region": "Europe"
+      },
+      {
+        "country": "Germany",
+        "code": "DEU",
+        "date": "2026-03-31",
+        "share": 31.1,
+        "gdpPerCapita": 62824,
+        "region": "Europe"
+      },
+      {
+        "country": "Poland",
+        "code": "POL",
+        "date": "2026-03-31",
+        "share": 31,
+        "gdpPerCapita": 46925,
+        "region": "Europe"
+      },
+      {
+        "country": "Italy",
+        "code": "ITA",
+        "date": "2026-03-31",
+        "share": 30.2,
+        "gdpPerCapita": 53606,
+        "region": "Europe"
+      },
+      {
+        "country": "Czechia",
+        "code": "CZE",
+        "date": "2026-03-31",
+        "share": 30.1,
+        "gdpPerCapita": 49292,
+        "region": "Europe"
+      },
+      {
+        "country": "Bulgaria",
+        "code": "BGR",
+        "date": "2026-03-31",
+        "share": 29.7,
+        "gdpPerCapita": 35326,
+        "region": "Europe"
+      },
+      {
+        "country": "Jordan",
+        "code": "JOR",
+        "date": "2026-03-31",
+        "share": 29.7,
+        "gdpPerCapita": 10794,
+        "region": "Asia"
+      },
+      {
+        "country": "Finland",
+        "code": "FIN",
+        "date": "2026-03-31",
+        "share": 29.5,
+        "gdpPerCapita": 55735,
+        "region": "Europe"
+      },
+      {
+        "country": "Saudi Arabia",
+        "code": "SAU",
+        "date": "2026-03-31",
+        "share": 29.4,
+        "gdpPerCapita": 63051,
+        "region": "Asia"
+      },
+      {
+        "country": "Slovenia",
+        "code": "SVN",
+        "date": "2026-03-31",
+        "share": 29,
+        "gdpPerCapita": 49091,
+        "region": "Europe"
+      },
+      {
+        "country": "Costa Rica",
+        "code": "CRI",
+        "date": "2026-03-31",
+        "share": 28.5,
+        "gdpPerCapita": 28443,
+        "region": "North America"
+      },
+      {
+        "country": "Lebanon",
+        "code": "LBN",
+        "date": "2026-03-31",
+        "share": 27.3,
+        "gdpPerCapita": 10469,
+        "region": "Asia"
+      },
+      {
+        "country": "Oman",
+        "code": "OMN",
+        "date": "2026-03-31",
+        "share": 26.5,
+        "gdpPerCapita": 36143,
+        "region": "Asia"
+      },
+      {
+        "country": "Vietnam",
+        "code": "VNM",
+        "date": "2026-03-31",
+        "share": 26.5,
+        "gdpPerCapita": 15457,
+        "region": "Asia"
+      },
+      {
+        "country": "Portugal",
+        "code": "PRT",
+        "date": "2026-03-31",
+        "share": 26.4,
+        "gdpPerCapita": 42577,
+        "region": "Europe"
+      },
+      {
+        "country": "Croatia",
+        "code": "HRV",
+        "date": "2026-03-31",
+        "share": 26.1,
+        "gdpPerCapita": 44172,
+        "region": "Europe"
+      },
+      {
+        "country": "Slovakia",
+        "code": "SVK",
+        "date": "2026-03-31",
+        "share": 26.1,
+        "gdpPerCapita": 40690,
+        "region": "Europe"
+      },
+      {
+        "country": "Dominican Republic",
+        "code": "DOM",
+        "date": "2026-03-31",
+        "share": 24.8,
+        "gdpPerCapita": 24543,
+        "region": "North America"
+      },
+      {
+        "country": "Uruguay",
+        "code": "URY",
+        "date": "2026-03-31",
+        "share": 24.6,
+        "gdpPerCapita": 32742,
+        "region": "South America"
+      },
+      {
+        "country": "Colombia",
+        "code": "COL",
+        "date": "2026-03-31",
+        "share": 24.5,
+        "gdpPerCapita": 18779,
+        "region": "South America"
+      },
+      {
+        "country": "Lithuania",
+        "code": "LTU",
+        "date": "2026-03-31",
+        "share": 24.3,
+        "gdpPerCapita": 48840,
+        "region": "Europe"
+      },
+      {
+        "country": "Serbia",
+        "code": "SRB",
+        "date": "2026-03-31",
+        "share": 24.1,
+        "gdpPerCapita": 27603,
+        "region": "Europe"
+      },
+      {
+        "country": "Jamaica",
+        "code": "JAM",
+        "date": "2026-03-31",
+        "share": 24,
+        "gdpPerCapita": 11358,
+        "region": "North America"
+      },
+      {
+        "country": "Panama",
+        "code": "PAN",
+        "date": "2026-03-31",
+        "share": 23.3,
+        "gdpPerCapita": 37516,
+        "region": "North America"
+      },
+      {
+        "country": "South Africa",
+        "code": "ZAF",
+        "date": "2026-03-31",
+        "share": 23.1,
+        "gdpPerCapita": 13592,
+        "region": "Africa"
+      },
+      {
+        "country": "Chile",
+        "code": "CHL",
+        "date": "2026-03-31",
+        "share": 22.7,
+        "gdpPerCapita": 30863,
+        "region": "South America"
+      },
+      {
+        "country": "Japan",
+        "code": "JPN",
+        "date": "2026-03-31",
+        "share": 22.5,
+        "gdpPerCapita": 48283,
+        "region": "Asia"
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "code": "BIH",
+        "date": "2026-03-31",
+        "share": 22.1,
+        "gdpPerCapita": 21178,
+        "region": "Europe"
+      },
+      {
+        "country": "Argentina",
+        "code": "ARG",
+        "date": "2026-03-31",
+        "share": 21.9,
+        "gdpPerCapita": 27847,
+        "region": "South America"
+      },
+      {
+        "country": "Malaysia",
+        "code": "MYS",
+        "date": "2026-03-31",
+        "share": 21.8,
+        "gdpPerCapita": 35461,
+        "region": "Asia"
+      },
+      {
+        "country": "Kuwait",
+        "code": "KWT",
+        "date": "2026-03-31",
+        "share": 21.1,
+        "gdpPerCapita": 48254,
+        "region": "Asia"
+      },
+      {
+        "country": "Greece",
+        "code": "GRC",
+        "date": "2026-03-31",
+        "share": 20.8,
+        "gdpPerCapita": 38219,
+        "region": "Europe"
+      },
+      {
+        "country": "Georgia",
+        "code": "GEO",
+        "date": "2026-03-31",
+        "share": 20.5,
+        "gdpPerCapita": 25136,
+        "region": "Asia"
+      },
+      {
+        "country": "Mexico",
+        "code": "MEX",
+        "date": "2026-03-31",
+        "share": 20.1,
+        "gdpPerCapita": 21912,
+        "region": "North America"
+      },
+      {
+        "country": "Philippines",
+        "code": "PHL",
+        "date": "2026-03-31",
+        "share": 20.1,
+        "gdpPerCapita": 10748,
+        "region": "Asia"
+      },
+      {
+        "country": "Ecuador",
+        "code": "ECU",
+        "date": "2026-03-31",
+        "share": 19.5,
+        "gdpPerCapita": 14319,
+        "region": "South America"
+      },
+      {
+        "country": "Brazil",
+        "code": "BRA",
+        "date": "2026-03-31",
+        "share": 19.1,
+        "gdpPerCapita": 20025,
+        "region": "South America"
+      },
+      {
+        "country": "Albania",
+        "code": "ALB",
+        "date": "2026-03-31",
+        "share": 18.5,
+        "gdpPerCapita": 22724,
+        "region": "Europe"
+      },
+      {
+        "country": "Moldova",
+        "code": "MDA",
+        "date": "2026-03-31",
+        "share": 18.5,
+        "gdpPerCapita": 17087,
+        "region": "Europe"
+      },
+      {
+        "country": "El Salvador",
+        "code": "SLV",
+        "date": "2026-03-31",
+        "share": 18.3,
+        "gdpPerCapita": 12050,
+        "region": "North America"
+      },
+      {
+        "country": "World",
+        "code": "OWID_WRL",
+        "date": "2026-03-31",
+        "share": 17.8,
+        "gdpPerCapita": 21914,
+        "region": "Other"
+      },
+      {
+        "country": "Azerbaijan",
+        "code": "AZE",
+        "date": "2026-03-31",
+        "share": 17.7,
+        "gdpPerCapita": 22314,
+        "region": "Asia"
+      },
+      {
+        "country": "India",
+        "code": "IND",
+        "date": "2026-03-31",
+        "share": 17.6,
+        "gdpPerCapita": 10039,
+        "region": "Asia"
+      },
+      {
+        "country": "Romania",
+        "code": "ROU",
+        "date": "2026-03-31",
+        "share": 17.5,
+        "gdpPerCapita": 40846,
+        "region": "Europe"
+      },
+      {
+        "country": "Turkey",
+        "code": "TUR",
+        "date": "2026-03-31",
+        "share": 17.4,
+        "gdpPerCapita": 37301,
+        "region": "Asia"
+      },
+      {
+        "country": "Mongolia",
+        "code": "MNG",
+        "date": "2026-03-31",
+        "share": 16.7,
+        "gdpPerCapita": 17773,
+        "region": "Asia"
+      },
+      {
+        "country": "China",
+        "code": "CHN",
+        "date": "2026-03-31",
+        "share": 16.4,
+        "gdpPerCapita": 25067,
+        "region": "Asia"
+      },
+      {
+        "country": "Guatemala",
+        "code": "GTM",
+        "date": "2026-03-31",
+        "share": 16.4,
+        "gdpPerCapita": 12987,
+        "region": "North America"
+      },
+      {
+        "country": "Peru",
+        "code": "PER",
+        "date": "2026-03-31",
+        "share": 16.4,
+        "gdpPerCapita": 16079,
+        "region": "South America"
+      },
+      {
+        "country": "Kazakhstan",
+        "code": "KAZ",
+        "date": "2026-03-31",
+        "share": 15.9,
+        "gdpPerCapita": 37851,
+        "region": "Asia"
+      },
+      {
+        "country": "Namibia",
+        "code": "NAM",
+        "date": "2026-03-31",
+        "share": 15.1,
+        "gdpPerCapita": 10242,
+        "region": "Africa"
+      },
+      {
+        "country": "Gabon",
+        "code": "GAB",
+        "date": "2026-03-31",
+        "share": 15,
+        "gdpPerCapita": 18986,
+        "region": "Africa"
+      },
+      {
+        "country": "Libya",
+        "code": "LBY",
+        "date": "2026-03-31",
+        "share": 15,
+        "gdpPerCapita": 14118,
+        "region": "Africa"
+      },
+      {
+        "country": "Botswana",
+        "code": "BWA",
+        "date": "2026-03-31",
+        "share": 14.8,
+        "gdpPerCapita": 17687,
+        "region": "Africa"
+      },
+      {
+        "country": "Egypt",
+        "code": "EGY",
+        "date": "2026-03-31",
+        "share": 14.8,
+        "gdpPerCapita": 17265,
+        "region": "Africa"
+      },
+      {
+        "country": "Nepal",
+        "code": "NPL",
+        "date": "2026-03-31",
+        "share": 14.2,
+        "gdpPerCapita": 5277,
+        "region": "Asia"
+      },
+      {
+        "country": "Indonesia",
+        "code": "IDN",
+        "date": "2026-03-31",
+        "share": 14.1,
+        "gdpPerCapita": 15091,
+        "region": "Asia"
+      },
+      {
+        "country": "Honduras",
+        "code": "HND",
+        "date": "2026-03-31",
+        "share": 14,
+        "gdpPerCapita": 6726,
+        "region": "North America"
+      },
+      {
+        "country": "Senegal",
+        "code": "SEN",
+        "date": "2026-03-31",
+        "share": 13.9,
+        "gdpPerCapita": 4669,
+        "region": "Africa"
+      },
+      {
+        "country": "Tunisia",
+        "code": "TUN",
+        "date": "2026-03-31",
+        "share": 13.5,
+        "gdpPerCapita": 13018,
+        "region": "Africa"
+      },
+      {
+        "country": "Algeria",
+        "code": "DZA",
+        "date": "2026-03-31",
+        "share": 13.2,
+        "gdpPerCapita": 15883,
+        "region": "Africa"
+      },
+      {
+        "country": "Cote d'Ivoire",
+        "code": "CIV",
+        "date": "2026-03-31",
+        "share": 13.1,
+        "gdpPerCapita": 7015,
+        "region": "Africa"
+      },
+      {
+        "country": "Zambia",
+        "code": "ZMB",
+        "date": "2026-03-31",
+        "share": 13.1,
+        "gdpPerCapita": 3742,
+        "region": "Africa"
+      },
+      {
+        "country": "Bolivia",
+        "code": "BOL",
+        "date": "2026-03-31",
+        "share": 12.7,
+        "gdpPerCapita": 11001,
+        "region": "South America"
+      },
+      {
+        "country": "Iran",
+        "code": "IRN",
+        "date": "2026-03-31",
+        "share": 12.6,
+        "gdpPerCapita": 16834,
+        "region": "Asia"
+      },
+      {
+        "country": "Iraq",
+        "code": "IRQ",
+        "date": "2026-03-31",
+        "share": 12.5,
+        "gdpPerCapita": 12192,
+        "region": "Asia"
+      },
+      {
+        "country": "Thailand",
+        "code": "THA",
+        "date": "2026-03-31",
+        "share": 12.4,
+        "gdpPerCapita": 22432,
+        "region": "Asia"
+      },
+      {
+        "country": "Paraguay",
+        "code": "PRY",
+        "date": "2026-03-31",
+        "share": 12.2,
+        "gdpPerCapita": 17246,
+        "region": "South America"
+      },
+      {
+        "country": "Nicaragua",
+        "code": "NIC",
+        "date": "2026-03-31",
+        "share": 11.8,
+        "gdpPerCapita": 7933,
+        "region": "North America"
+      },
+      {
+        "country": "Morocco",
+        "code": "MAR",
+        "date": "2026-03-31",
+        "share": 11.7,
+        "gdpPerCapita": 9495,
+        "region": "Africa"
+      },
+      {
+        "country": "Gambia",
+        "code": "GMB",
+        "date": "2026-03-31",
+        "share": 11.4,
+        "gdpPerCapita": 3167,
+        "region": "Africa"
+      },
+      {
+        "country": "Pakistan",
+        "code": "PAK",
+        "date": "2026-03-31",
+        "share": 11.4,
+        "gdpPerCapita": 5617,
+        "region": "Asia"
+      },
+      {
+        "country": "Angola",
+        "code": "AGO",
+        "date": "2026-03-31",
+        "share": 10.9,
+        "gdpPerCapita": 8760,
+        "region": "Africa"
+      },
+      {
+        "country": "Madagascar",
+        "code": "MDG",
+        "date": "2026-03-31",
+        "share": 10.9,
+        "gdpPerCapita": 1668,
+        "region": "Africa"
+      },
+      {
+        "country": "Malawi",
+        "code": "MWI",
+        "date": "2026-03-31",
+        "share": 10.9,
+        "gdpPerCapita": 1623,
+        "region": "Africa"
+      },
+      {
+        "country": "Mozambique",
+        "code": "MOZ",
+        "date": "2026-03-31",
+        "share": 10.9,
+        "gdpPerCapita": 1451,
+        "region": "Africa"
+      },
+      {
+        "country": "French Guiana",
+        "code": "GUF",
+        "date": "2026-03-31",
+        "share": 10.3,
+        "gdpPerCapita": null,
+        "region": "South America"
+      },
+      {
+        "country": "Guyana",
+        "code": "GUY",
+        "date": "2026-03-31",
+        "share": 10.3,
+        "gdpPerCapita": 83659,
+        "region": "South America"
+      },
+      {
+        "country": "Suriname",
+        "code": "SUR",
+        "date": "2026-03-31",
+        "share": 10.3,
+        "gdpPerCapita": 19357,
+        "region": "South America"
+      },
+      {
+        "country": "Venezuela",
+        "code": "VEN",
+        "date": "2026-03-31",
+        "share": 10.3,
+        "gdpPerCapita": null,
+        "region": "South America"
+      },
+      {
+        "country": "Benin",
+        "code": "BEN",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 4116,
+        "region": "Africa"
+      },
+      {
+        "country": "Burkina Faso",
+        "code": "BFA",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 2625,
+        "region": "Africa"
+      },
+      {
+        "country": "Ghana",
+        "code": "GHA",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 7358,
+        "region": "Africa"
+      },
+      {
+        "country": "Guinea",
+        "code": "GIN",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 4217,
+        "region": "Africa"
+      },
+      {
+        "country": "Guinea-Bissau",
+        "code": "GNB",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 2814,
+        "region": "Africa"
+      },
+      {
+        "country": "Liberia",
+        "code": "LBR",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 1693,
+        "region": "Africa"
+      },
+      {
+        "country": "Mali",
+        "code": "MLI",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 2993,
+        "region": "Africa"
+      },
+      {
+        "country": "Mauritania",
+        "code": "MRT",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 6559,
+        "region": "Africa"
+      },
+      {
+        "country": "Niger",
+        "code": "NER",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 1861,
+        "region": "Africa"
+      },
+      {
+        "country": "Nigeria",
+        "code": "NGA",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 8145,
+        "region": "Africa"
+      },
+      {
+        "country": "Sierra Leone",
+        "code": "SLE",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 3176,
+        "region": "Africa"
+      },
+      {
+        "country": "Togo",
+        "code": "TGO",
+        "date": "2026-03-31",
+        "share": 10.1,
+        "gdpPerCapita": 3486,
+        "region": "Africa"
+      },
+      {
+        "country": "Myanmar",
+        "code": "MMR",
+        "date": "2026-03-31",
+        "share": 10,
+        "gdpPerCapita": 5137,
+        "region": "Asia"
+      },
+      {
+        "country": "Lesotho",
+        "code": "LSO",
+        "date": "2026-03-31",
+        "share": 9.8,
+        "gdpPerCapita": 2721,
+        "region": "Africa"
+      },
+      {
+        "country": "Belarus",
+        "code": "BLR",
+        "date": "2026-03-31",
+        "share": 9.6,
+        "gdpPerCapita": 29666,
+        "region": "Europe"
+      },
+      {
+        "country": "Kyrgyzstan",
+        "code": "KGZ",
+        "date": "2026-03-31",
+        "share": 9.5,
+        "gdpPerCapita": 7878,
+        "region": "Asia"
+      },
+      {
+        "country": "Russia",
+        "code": "RUS",
+        "date": "2026-03-31",
+        "share": 9.5,
+        "gdpPerCapita": 42358,
+        "region": "Europe"
+      },
+      {
+        "country": "Ukraine",
+        "code": "UKR",
+        "date": "2026-03-31",
+        "share": 9.4,
+        "gdpPerCapita": 16155,
+        "region": "Europe"
+      },
+      {
+        "country": "Cameroon",
+        "code": "CMR",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 4946,
+        "region": "Africa"
+      },
+      {
+        "country": "Central African Republic",
+        "code": "CAF",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 1123,
+        "region": "Africa"
+      },
+      {
+        "country": "Chad",
+        "code": "TCD",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 2481,
+        "region": "Africa"
+      },
+      {
+        "country": "Congo",
+        "code": "COG",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 6194,
+        "region": "Africa"
+      },
+      {
+        "country": "Democratic Republic of Congo",
+        "code": "COD",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 1641,
+        "region": "Africa"
+      },
+      {
+        "country": "Kenya",
+        "code": "KEN",
+        "date": "2026-03-31",
+        "share": 8.7,
+        "gdpPerCapita": 5995,
+        "region": "Africa"
+      },
+      {
+        "country": "Haiti",
+        "code": "HTI",
+        "date": "2026-03-31",
+        "share": 8.5,
+        "gdpPerCapita": 2678,
+        "region": "North America"
+      },
+      {
+        "country": "Zimbabwe",
+        "code": "ZWE",
+        "date": "2026-03-31",
+        "share": 8.5,
+        "gdpPerCapita": 5529,
+        "region": "Africa"
+      },
+      {
+        "country": "Bangladesh",
+        "code": "BGD",
+        "date": "2026-03-31",
+        "share": 7.8,
+        "gdpPerCapita": 8677,
+        "region": "Asia"
+      },
+      {
+        "country": "Laos",
+        "code": "LAO",
+        "date": "2026-03-31",
+        "share": 7.8,
+        "gdpPerCapita": 8873,
+        "region": "Asia"
+      },
+      {
+        "country": "Papua New Guinea",
+        "code": "PNG",
+        "date": "2026-03-31",
+        "share": 7.7,
+        "gdpPerCapita": 4456,
+        "region": "Oceania"
+      },
+      {
+        "country": "Burundi",
+        "code": "BDI",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 1067,
+        "region": "Africa"
+      },
+      {
+        "country": "Eritrea",
+        "code": "ERI",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": null,
+        "region": "Africa"
+      },
+      {
+        "country": "Ethiopia",
+        "code": "ETH",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 3095,
+        "region": "Africa"
+      },
+      {
+        "country": "Somalia",
+        "code": "SOM",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 1404,
+        "region": "Africa"
+      },
+      {
+        "country": "South Sudan",
+        "code": "SSD",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": null,
+        "region": "Africa"
+      },
+      {
+        "country": "Sudan",
+        "code": "SDN",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 1873,
+        "region": "Africa"
+      },
+      {
+        "country": "Tanzania",
+        "code": "TZA",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 3821,
+        "region": "Africa"
+      },
+      {
+        "country": "Uganda",
+        "code": "UGA",
+        "date": "2026-03-31",
+        "share": 7.6,
+        "gdpPerCapita": 2980,
+        "region": "Africa"
+      },
+      {
+        "country": "Syria",
+        "code": "SYR",
+        "date": "2026-03-31",
+        "share": 7.5,
+        "gdpPerCapita": 4579,
+        "region": "Asia"
+      },
+      {
+        "country": "Armenia",
+        "code": "ARM",
+        "date": "2026-03-31",
+        "share": 7.4,
+        "gdpPerCapita": 21153,
+        "region": "Asia"
+      },
+      {
+        "country": "Sri Lanka",
+        "code": "LKA",
+        "date": "2026-03-31",
+        "share": 7.3,
+        "gdpPerCapita": 14583,
+        "region": "Asia"
+      },
+      {
+        "country": "Rwanda",
+        "code": "RWA",
+        "date": "2026-03-31",
+        "share": 7.2,
+        "gdpPerCapita": 3559,
+        "region": "Africa"
+      },
+      {
+        "country": "Uzbekistan",
+        "code": "UZB",
+        "date": "2026-03-31",
+        "share": 7.2,
+        "gdpPerCapita": 11623,
+        "region": "Asia"
+      },
+      {
+        "country": "Cuba",
+        "code": "CUB",
+        "date": "2026-03-31",
+        "share": 6.7,
+        "gdpPerCapita": null,
+        "region": "North America"
+      },
+      {
+        "country": "Afghanistan",
+        "code": "AFG",
+        "date": "2026-03-31",
+        "share": 6.1,
+        "gdpPerCapita": 1964,
+        "region": "Asia"
+      },
+      {
+        "country": "Tajikistan",
+        "code": "TJK",
+        "date": "2026-03-31",
+        "share": 6.1,
+        "gdpPerCapita": 5062,
+        "region": "Asia"
+      },
+      {
+        "country": "Turkmenistan",
+        "code": "TKM",
+        "date": "2026-03-31",
+        "share": 6.1,
+        "gdpPerCapita": 19314,
+        "region": "Asia"
+      },
+      {
+        "country": "Cambodia",
+        "code": "KHM",
+        "date": "2026-03-31",
+        "share": 5.7,
+        "gdpPerCapita": 7300,
+        "region": "Asia"
+      }
+    ]
+  },
+  "enterpriseAdoption": {
+    "latestYear": 2025,
+    "globalSharePct": 88,
+    "byRegion": {
+      "All geographies": [
+        {
+          "year": 2021,
+          "share": 56
+        },
+        {
+          "year": 2022,
+          "share": 50
+        },
+        {
+          "year": 2023,
+          "share": 55
+        },
+        {
+          "year": 2024,
+          "share": 78
+        },
+        {
+          "year": 2025,
+          "share": 88
+        }
+      ],
+      "Asia-Pacific": [
+        {
+          "year": 2021,
+          "share": 64
+        },
+        {
+          "year": 2022,
+          "share": 55
+        },
+        {
+          "year": 2023,
+          "share": 58
+        },
+        {
+          "year": 2024,
+          "share": 72
+        },
+        {
+          "year": 2025,
+          "share": 82
+        }
+      ],
+      "Developing markets": [
+        {
+          "year": 2021,
+          "share": 52.03603
+        },
+        {
+          "year": 2022,
+          "share": 44
+        },
+        {
+          "year": 2023,
+          "share": 49
+        },
+        {
+          "year": 2024,
+          "share": 77
+        },
+        {
+          "year": 2025,
+          "share": 88
+        }
+      ],
+      "Europe": [
+        {
+          "year": 2021,
+          "share": 51
+        },
+        {
+          "year": 2022,
+          "share": 48
+        },
+        {
+          "year": 2023,
+          "share": 57
+        },
+        {
+          "year": 2024,
+          "share": 80
+        },
+        {
+          "year": 2025,
+          "share": 91
+        }
+      ],
+      "Greater China": [
+        {
+          "year": 2021,
+          "share": 61
+        },
+        {
+          "year": 2022,
+          "share": 41
+        },
+        {
+          "year": 2023,
+          "share": 48
+        },
+        {
+          "year": 2024,
+          "share": 75
+        },
+        {
+          "year": 2025,
+          "share": 88
+        }
+      ],
+      "North America": [
+        {
+          "year": 2021,
+          "share": 55
+        },
+        {
+          "year": 2022,
+          "share": 59
+        },
+        {
+          "year": 2023,
+          "share": 61
+        },
+        {
+          "year": 2024,
+          "share": 82
+        },
+        {
+          "year": 2025,
+          "share": 90
+        }
+      ]
+    }
+  },
+  "robotaxis": {
+    "latestMonth": "2026-09",
+    "latestKm": 16773063,
+    "series": [
+      {
+        "month": "2022-03",
+        "km": 20583
+      },
+      {
+        "month": "2022-04",
+        "km": 20970
+      },
+      {
+        "month": "2022-05",
+        "km": 23901
+      },
+      {
+        "month": "2022-06",
+        "km": 18021
+      },
+      {
+        "month": "2022-07",
+        "km": 19213
+      },
+      {
+        "month": "2022-08",
+        "km": 17841
+      },
+      {
+        "month": "2022-09",
+        "km": 17576
+      },
+      {
+        "month": "2022-10",
+        "km": 20830
+      },
+      {
+        "month": "2022-11",
+        "km": 20904
+      },
+      {
+        "month": "2022-12",
+        "km": 24461
+      },
+      {
+        "month": "2023-01",
+        "km": 30309
+      },
+      {
+        "month": "2023-02",
+        "km": 20493
+      },
+      {
+        "month": "2023-03",
+        "km": 22891
+      },
+      {
+        "month": "2023-04",
+        "km": 25935
+      },
+      {
+        "month": "2023-05",
+        "km": 26215
+      },
+      {
+        "month": "2023-06",
+        "km": 16742
+      },
+      {
+        "month": "2023-07",
+        "km": 13384
+      },
+      {
+        "month": "2023-08",
+        "km": 164303
+      },
+      {
+        "month": "2023-09",
+        "km": 317816
+      },
+      {
+        "month": "2023-10",
+        "km": 402755
+      },
+      {
+        "month": "2023-11",
+        "km": 316579
+      },
+      {
+        "month": "2023-12",
+        "km": 423170
+      },
+      {
+        "month": "2024-01",
+        "km": 415748
+      },
+      {
+        "month": "2024-02",
+        "km": 416408
+      },
+      {
+        "month": "2024-03",
+        "km": 487548
+      },
+      {
+        "month": "2024-04",
+        "km": 532756
+      },
+      {
+        "month": "2024-05",
+        "km": 905890
+      },
+      {
+        "month": "2024-06",
+        "km": 1286120
+      },
+      {
+        "month": "2024-07",
+        "km": 1761991
+      },
+      {
+        "month": "2024-08",
+        "km": 2249501
+      },
+      {
+        "month": "2024-09",
+        "km": 2499442
+      },
+      {
+        "month": "2024-10",
+        "km": 3128965
+      },
+      {
+        "month": "2024-11",
+        "km": 3486610
+      },
+      {
+        "month": "2024-12",
+        "km": 3801416
+      },
+      {
+        "month": "2025-01",
+        "km": 3591931
+      },
+      {
+        "month": "2025-02",
+        "km": 3750371
+      },
+      {
+        "month": "2025-03",
+        "km": 5028021
+      },
+      {
+        "month": "2025-04",
+        "km": 5626468
+      },
+      {
+        "month": "2025-05",
+        "km": 6560914
+      },
+      {
+        "month": "2025-06",
+        "km": 4417638
+      },
+      {
+        "month": "2025-07",
+        "km": 6027896
+      },
+      {
+        "month": "2025-08",
+        "km": 7005670
+      },
+      {
+        "month": "2025-09",
+        "km": 7652047
+      },
+      {
+        "month": "2025-10",
+        "km": 9054656
+      },
+      {
+        "month": "2025-11",
+        "km": 9454403
+      },
+      {
+        "month": "2025-12",
+        "km": 9401292
+      },
+      {
+        "month": "2026-01",
+        "km": 9796341
+      },
+      {
+        "month": "2026-02",
+        "km": 9226116
+      },
+      {
+        "month": "2026-03",
+        "km": 10428064
+      },
+      {
+        "month": "2026-04",
+        "km": 13465390
+      },
+      {
+        "month": "2026-05",
+        "km": 14131260
+      },
+      {
+        "month": "2026-06",
+        "km": 12946270
+      },
+      {
+        "month": "2026-07",
+        "km": 12878619
+      },
+      {
+        "month": "2026-08",
+        "km": 13890989
+      },
+      {
+        "month": "2026-09",
+        "km": 16773063
+      }
+    ]
+  },
+  "openrouter": {
+    "totalModels": 471,
+    "openWeightCount": 182,
+    "proprietaryCount": 289,
+    "medianInputPricePerM": 0.5,
+    "medianOutputPricePerM": 2.1,
+    "maxContextLength": 2000000,
+    "models": [
+      {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen: Qwen4 35B A3B",
+        "provider": "qwen",
+        "contextLength": 1048576,
+        "promptPerM": 0.06,
+        "completionPerM": 0.36,
+        "blendedPerM": 0.135,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen4-35b-a3b:tee",
+        "name": "Qwen: Qwen4 35B A3B (TEE)",
+        "provider": "qwen",
+        "contextLength": 1048576,
+        "promptPerM": 0.039,
+        "completionPerM": 0.29,
+        "blendedPerM": 0.102,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax: MiniMax M4",
+        "provider": "minimax",
+        "contextLength": 1000000,
+        "promptPerM": 0.8,
+        "completionPerM": 3.1,
+        "blendedPerM": 1.375,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "z-ai/glm-5.4",
+        "name": "Z.ai: GLM 5.4",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 1.4,
+        "completionPerM": 4.4,
+        "blendedPerM": 2.15,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "provider": "amazon",
+        "contextLength": 1048576,
+        "promptPerM": 1,
+        "completionPerM": 3,
+        "blendedPerM": 1.5,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "amazon/ergo-1.0:tee",
+        "name": "Amazon Ergo (TEE)",
+        "provider": "amazon",
+        "contextLength": 1048576,
+        "promptPerM": 0.765,
+        "completionPerM": 2.385,
+        "blendedPerM": 1.17,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "~google/gemini-hydrogen-latest",
+        "name": "Google: Gemini Hydrogen Latest",
+        "provider": "~google",
+        "contextLength": 1048576,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "~google/gemini-carbon-latest",
+        "name": "Google: Gemini Carbon Latest",
+        "provider": "~google",
+        "contextLength": 1048576,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "~google/gemini-neon-latest",
+        "name": "Google: Gemini Neon Latest",
+        "provider": "~google",
+        "contextLength": 1048576,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "~moonshotai/kimi-pro-latest",
+        "name": "MoonshotAI: Kimi Pro Latest",
+        "provider": "~moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 0.24,
+        "completionPerM": 8.152,
+        "blendedPerM": 2.218,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
+        "provider": "stepfun",
+        "contextLength": 1048576,
+        "promptPerM": 1,
+        "completionPerM": 2.7,
+        "blendedPerM": 1.425,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "inclusionai/lingsante-3.1-air-vl",
+        "name": "inclusionAI: LingSante 3.1 Air VL",
+        "provider": "inclusionai",
+        "contextLength": 131072,
+        "promptPerM": 0.12,
+        "completionPerM": 0.36,
+        "blendedPerM": 0.18,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "inclusionai/ling-3.2-air",
+        "name": "inclusionAI: Ling 3.2 Air",
+        "provider": "inclusionai",
+        "contextLength": 262144,
+        "promptPerM": 0.5,
+        "completionPerM": 1,
+        "blendedPerM": 0.625,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
+        "provider": "upstage",
+        "contextLength": 524288,
+        "promptPerM": 0.01,
+        "completionPerM": 0.04,
+        "blendedPerM": 0.018,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "upstage/solar-pro-4-contributor",
+        "name": "Upstage: Solar Pro 4 Contributor",
+        "provider": "upstage",
+        "contextLength": 524288,
+        "promptPerM": 0.09,
+        "completionPerM": 0.36,
+        "blendedPerM": 0.158,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-flash-mopd",
+        "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+        "provider": "xiaomi",
+        "contextLength": 1048576,
+        "promptPerM": 0.5,
+        "completionPerM": 1,
+        "blendedPerM": 0.625,
+        "isOpenWeight": true,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "thinkingmachines/inkling-2-mini",
+        "name": "Thinking Machines: Inkling 2 Mini",
+        "provider": "thinkingmachines",
+        "contextLength": 1048576,
+        "promptPerM": 0.025,
+        "completionPerM": 0.099,
+        "blendedPerM": 0.043,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "thinkingmachines/inkling-2-mini:tee",
+        "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "provider": "thinkingmachines",
+        "contextLength": 262144,
+        "promptPerM": 0.025,
+        "completionPerM": 0.1,
+        "blendedPerM": 0.044,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "radixark/daisyrose-27b",
+        "name": "RadixArk: DaisyRose 27B",
+        "provider": "radixark",
+        "contextLength": 262144,
+        "promptPerM": 0.15,
+        "completionPerM": 1.875,
+        "blendedPerM": 0.581,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/pixtral-large-2502",
+        "name": "Mistral: Pixtral Large 2502",
+        "provider": "mistralai",
+        "contextLength": 128000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemini-4-neon",
+        "name": "Google: Gemini 4 Neon",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-4-neon:batch",
+        "name": "Google: Gemini 4 Neon (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "openai/gpt-6.2-astra-pro",
+        "name": "OpenAI: GPT-6.2 Astra Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-astra-pro:batch",
+        "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-astra",
+        "name": "OpenAI: GPT-6.2 Astra",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-astra:batch",
+        "name": "OpenAI: GPT-6.2 Astra (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-sol-pro",
+        "name": "OpenAI: GPT-6.2 Sol Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-sol-pro:batch",
+        "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-sol",
+        "name": "OpenAI: GPT-6.2 Sol",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.2-sol:batch",
+        "name": "OpenAI: GPT-6.2 Sol (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "tencent/hy4-flash",
+        "name": "Tencent: Hy4 flash",
+        "provider": "tencent",
+        "contextLength": 1048576,
+        "promptPerM": 0.07,
+        "completionPerM": 0.281,
+        "blendedPerM": 0.123,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "qwen/qwen4-max",
+        "name": "Qwen: Qwen4 Max",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 1.425,
+        "completionPerM": 4.275,
+        "blendedPerM": 2.137,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "inclusionai/ling-3.2-flash",
+        "name": "inclusionAI: Ling 3.2 Flash",
+        "provider": "inclusionai",
+        "contextLength": 262144,
+        "promptPerM": 0.3,
+        "completionPerM": 0.9,
+        "blendedPerM": 0.45,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Google: Gemini 4 Hydrogen",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-4-hydrogen:batch",
+        "name": "Google: Gemini 4 Hydrogen (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.75,
+        "completionPerM": 3.75,
+        "blendedPerM": 1.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "baidu/ernie-5.5-flash-preview",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview",
+        "provider": "baidu",
+        "contextLength": 1024000,
+        "promptPerM": 0.28,
+        "completionPerM": 1.13,
+        "blendedPerM": 0.493,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "baidu/ernie-light-dt-1.0-intl",
+        "name": "Baidu: ERNIE-Light-DT-1.0",
+        "provider": "baidu",
+        "contextLength": 1024000,
+        "promptPerM": 1.13,
+        "completionPerM": 3.94,
+        "blendedPerM": 1.833,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-4-carbon",
+        "name": "Google: Gemini 4 Carbon",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-4-carbon:batch",
+        "name": "Google: Gemini 4 Carbon (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines: Inkling 2 Small",
+        "provider": "thinkingmachines",
+        "contextLength": 1048576,
+        "promptPerM": 0.15,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.238,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Anthropic: Claude Fable 5.2",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5.2:batch",
+        "name": "Anthropic: Claude Fable 5.2 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "meta/muse-ember",
+        "name": "Meta: Muse Ember",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "anthropic/claude-mythos-5.2",
+        "name": "Anthropic: Claude Mythos 5.2",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b",
+        "name": "LiquidAI: LFM3-1.7B",
+        "provider": "liquid",
+        "contextLength": 262144,
+        "promptPerM": 0.08,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.11,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-omni-1.2-flash",
+        "name": "Google: Gemini Omni 1.2 Flash",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 1.5,
+        "completionPerM": 9,
+        "blendedPerM": 3.375,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text+video"
+      },
+      {
+        "id": "kt/midm-k-3.0-pro",
+        "name": "KT: Mi:dm K 3.0 Pro",
+        "provider": "kt",
+        "contextLength": 261795,
+        "promptPerM": 0.2,
+        "completionPerM": 0.8,
+        "blendedPerM": 0.35,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-omni-1.1-flash",
+        "name": "Google: Gemini Omni 1.1 Flash",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 1.5,
+        "completionPerM": 9,
+        "blendedPerM": 3.375,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text+video"
+      },
+      {
+        "id": "ricursiveai/ripple-65b-preview",
+        "name": "Ricursive: Ripple 65B Preview",
+        "provider": "ricursiveai",
+        "contextLength": 131072,
+        "promptPerM": 0.2,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.3,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "tencent/hy4",
+        "name": "Tencent: Hy4",
+        "provider": "tencent",
+        "contextLength": 1048576,
+        "promptPerM": 0.834,
+        "completionPerM": 2.501,
+        "blendedPerM": 1.251,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "motif-technologies/motif-3",
+        "name": "Motif Technologies: Motif 3",
+        "provider": "motif-technologies",
+        "contextLength": 262144,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-flashx-legal",
+        "name": "Z.ai: GLM 5.3 FlashX Legal",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.37,
+        "completionPerM": 1.25,
+        "blendedPerM": 0.59,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "openai/gpt-5.6-cyber",
+        "name": "OpenAI: GPT-5.6 Cyber",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 12.5,
+        "completionPerM": 75,
+        "blendedPerM": 28.125,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "anthropic/claude-mythos-5",
+        "name": "Anthropic: Claude Mythos 5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-mythos-5.1",
+        "name": "Anthropic: Claude Mythos 5.1",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "particle-ai/particle-1",
+        "name": "Particle AI: Particle-1",
+        "provider": "particle-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.07,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.178,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-6.1-terra-pro",
+        "name": "OpenAI: GPT-6.1 Terra Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-terra-pro:batch",
+        "name": "OpenAI: GPT-6.1 Terra Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.5,
+        "completionPerM": 2.5,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-terra",
+        "name": "OpenAI: GPT-6.1 Terra",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-terra:batch",
+        "name": "OpenAI: GPT-6.1 Terra (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.5,
+        "completionPerM": 2.5,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "provider": "moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 0.253,
+        "completionPerM": 8.1,
+        "blendedPerM": 2.215,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro:batch",
+        "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+        "provider": "moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 0.372,
+        "completionPerM": 5.583,
+        "blendedPerM": 1.675,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "provider": "minimax",
+        "contextLength": 1048576,
+        "promptPerM": 0.075,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.131,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.02,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.065,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017:batch",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.035,
+        "completionPerM": 0.149,
+        "blendedPerM": 0.064,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "elorian/glimpse",
+        "name": "Elorian: Glimpse",
+        "provider": "elorian",
+        "contextLength": 262144,
+        "promptPerM": 0.6,
+        "completionPerM": 3,
+        "blendedPerM": 1.2,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "name": "Reflection: Beam 1.0 501B A23B",
+        "provider": "reflection",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 1,
+        "blendedPerM": 0.475,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "prism-ml/ternary-bonsai-2-9b",
+        "name": "PrismML: Ternary Bonsai 2 9B",
+        "provider": "prism-ml",
+        "contextLength": 262144,
+        "promptPerM": 0.08,
+        "completionPerM": 0.13,
+        "blendedPerM": 0.093,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "meta/muse-spark-open",
+        "name": "Meta: Muse Spark Open",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 1.25,
+        "completionPerM": 4.25,
+        "blendedPerM": 2,
+        "isOpenWeight": true,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl",
+        "name": "NVIDIA: Nemotron 3.5 Super VL",
+        "provider": "nvidia",
+        "contextLength": 1048576,
+        "promptPerM": 0.15,
+        "completionPerM": 0.47,
+        "blendedPerM": 0.23,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "liquid/lfm-2.5-24b-a2b",
+        "name": "LiquidAI: LFM2.5-24B-A2B",
+        "provider": "liquid",
+        "contextLength": 128000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.7,
+        "blendedPerM": 0.213,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-4-argon",
+        "name": "Google: Gemini 4 Argon",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-4-argon:batch",
+        "name": "Google: Gemini 4 Argon (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "scaledown/summarize",
+        "name": "ScaleDown: Summarize",
+        "provider": "scaledown",
+        "contextLength": 1000000,
+        "promptPerM": 0.04,
+        "completionPerM": 0,
+        "blendedPerM": 0.03,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "scaledown/extract",
+        "name": "ScaleDown: Extract",
+        "provider": "scaledown",
+        "contextLength": 1000000,
+        "promptPerM": 0.04,
+        "completionPerM": 0,
+        "blendedPerM": 0.03,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "meta/muse-wonder",
+        "name": "Meta: Muse Wonder",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Anthropic: Claude Haiku 5.5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-haiku-5.5:batch",
+        "name": "Anthropic: Claude Haiku 5.5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.25,
+        "blendedPerM": 0.1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemini-nano-banana-2.1",
+        "name": "Google: Nano Banana 2.1",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "google/gemini-nano-banana-2.1:batch",
+        "name": "Google: Nano Banana 2.1 (batch)",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 0.75,
+        "completionPerM": 3.75,
+        "blendedPerM": 1.5,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "mistralai/mistral-large-4-0",
+        "name": "Mistral: Mistral Large 4",
+        "provider": "mistralai",
+        "contextLength": 1048576,
+        "promptPerM": 0.7,
+        "completionPerM": 2.1,
+        "blendedPerM": 1.05,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "inclusionai/ling-3.1-flash",
+        "name": "inclusionAI: Ling 3.1 Flash",
+        "provider": "inclusionai",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 0.9,
+        "blendedPerM": 0.45,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-6.1-sol-pro",
+        "name": "OpenAI: GPT-6.1 Sol Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-sol-pro:batch",
+        "name": "OpenAI: GPT-6.1 Sol Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-sol",
+        "name": "OpenAI: GPT-6.1 Sol",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6.1-sol:batch",
+        "name": "OpenAI: GPT-6.1 Sol (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Anthropic: Claude Sonnet 5.5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.5:batch",
+        "name": "Anthropic: Claude Sonnet 5.5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "perceptron/perceptron-mk1.5",
+        "name": "Perceptron: Perceptron Mk1.5",
+        "provider": "perceptron",
+        "contextLength": 36864,
+        "promptPerM": 0.15,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.488,
+        "isOpenWeight": false,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "fireworks/ember-1",
+        "name": "Fireworks: Ember-1",
+        "provider": "fireworks",
+        "contextLength": 1048576,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-prime",
+        "name": "Z.ai: GLM 5.3 Prime",
+        "provider": "z-ai",
+        "contextLength": 1000000,
+        "promptPerM": 1.68,
+        "completionPerM": 5.28,
+        "blendedPerM": 2.58,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3.8-max-prime",
+        "name": "Qwen: Qwen3.8 Max Prime",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 4,
+        "completionPerM": 12,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "aion-labs/aion-3.5-mini",
+        "name": "AionLabs: Aion 3.5 Mini",
+        "provider": "aion-labs",
+        "contextLength": 262144,
+        "promptPerM": 0.7,
+        "completionPerM": 1.4,
+        "blendedPerM": 0.875,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "aion-labs/aion-3.5",
+        "name": "AionLabs: Aion 3.5",
+        "provider": "aion-labs",
+        "contextLength": 262144,
+        "promptPerM": 3,
+        "completionPerM": 6,
+        "blendedPerM": 3.75,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "cohere/command-a-plus",
+        "name": "Cohere: Command A+",
+        "provider": "cohere",
+        "contextLength": 192000,
+        "promptPerM": 0.3,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.6,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-6-luna-pro",
+        "name": "OpenAI: GPT-6 Luna Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-luna-pro:batch",
+        "name": "OpenAI: GPT-6 Luna Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.25,
+        "blendedPerM": 0.1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-luna",
+        "name": "OpenAI: GPT-6 Luna",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-luna:batch",
+        "name": "OpenAI: GPT-6 Luna (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.25,
+        "blendedPerM": 0.1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-sol-pro",
+        "name": "OpenAI: GPT-6 Sol Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-sol-pro:batch",
+        "name": "OpenAI: GPT-6 Sol Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-sol",
+        "name": "OpenAI: GPT-6 Sol",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-sol:batch",
+        "name": "OpenAI: GPT-6 Sol (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Anthropic: Claude Opus 5.5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-5.5:batch",
+        "name": "Anthropic: Claude Opus 5.5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+        "provider": "xiaomi",
+        "contextLength": 1048576,
+        "promptPerM": 4.35,
+        "completionPerM": 8.7,
+        "blendedPerM": 5.438,
+        "isOpenWeight": false,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "Xiaomi: MiMo-V2.6-Flash",
+        "provider": "xiaomi",
+        "contextLength": 1048576,
+        "promptPerM": 0.14,
+        "completionPerM": 0.28,
+        "blendedPerM": 0.175,
+        "isOpenWeight": true,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "Xiaomi: MiMo-V2.6-Pro",
+        "provider": "xiaomi",
+        "contextLength": 1048576,
+        "promptPerM": 0.435,
+        "completionPerM": 0.87,
+        "blendedPerM": 0.544,
+        "isOpenWeight": true,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "x-ai/grok-4.7",
+        "name": "SpaceXSI: Grok 4.7",
+        "provider": "x-ai",
+        "contextLength": 500000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.7:batch",
+        "name": "SpaceXSI: Grok 4.7 (batch)",
+        "provider": "x-ai",
+        "contextLength": 500000,
+        "promptPerM": 1.6,
+        "completionPerM": 4.8,
+        "blendedPerM": 2.4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3.8-omni-flash",
+        "name": "Qwen: Qwen3.8 Omni Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.15,
+        "completionPerM": 0.47,
+        "blendedPerM": 0.23,
+        "isOpenWeight": false,
+        "modality": "text+image+audio+video->text"
+      },
+      {
+        "id": "prism-ml/ternary-bonsai-2-27b",
+        "name": "PrismML: Ternary Bonsai 2 27B",
+        "provider": "prism-ml",
+        "contextLength": 262144,
+        "promptPerM": 0.075,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.181,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-flashx",
+        "name": "Z.ai: GLM 5.3 FlashX",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.37,
+        "completionPerM": 1.25,
+        "blendedPerM": 0.59,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "~deepseek/deepseek-pro-latest",
+        "name": "DeepSeek: DeepSeek Pro Latest",
+        "provider": "~deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.156,
+        "completionPerM": 0.467,
+        "blendedPerM": 0.234,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "~deepseek/deepseek-flash-latest",
+        "name": "DeepSeek: DeepSeek Flash Latest",
+        "provider": "~deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.02,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.065,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "~deepseek/deepseek-flash-latest:tee",
+        "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "provider": "~deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "inference-net/schematron-v2-turbo",
+        "name": "Inference.net: Schematron V2 Turbo",
+        "provider": "inference-net",
+        "contextLength": 128000,
+        "promptPerM": 0.03,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.06,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "inference-net/schematron-v2-small",
+        "name": "Inference.net: Schematron V2 Small",
+        "provider": "inference-net",
+        "contextLength": 128000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.23,
+        "blendedPerM": 0.095,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "~openai/gpt-astra-latest",
+        "name": "OpenAI: GPT Astra Latest",
+        "provider": "~openai",
+        "contextLength": 1050000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~openai/gpt-sol-latest",
+        "name": "OpenAI: GPT Sol Latest",
+        "provider": "~openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~openai/gpt-terra-latest",
+        "name": "OpenAI: GPT Terra Latest",
+        "provider": "~openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~openai/gpt-luna-latest",
+        "name": "OpenAI: GPT Luna Latest",
+        "provider": "~openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "sakana/fugu-ultra-v2",
+        "name": "Sakana: Fugu Ultra v2",
+        "provider": "sakana",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 30,
+        "blendedPerM": 11.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "sakana/fugu-max",
+        "name": "Sakana: Fugu Max",
+        "provider": "sakana",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "inclusionai/ling-3.0-flash-vl",
+        "name": "inclusionAI: Ling 3.0 Flash VL",
+        "provider": "inclusionai",
+        "contextLength": 131072,
+        "promptPerM": 0.06,
+        "completionPerM": 0.18,
+        "blendedPerM": 0.09,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.05,
+        "completionPerM": 0.48,
+        "blendedPerM": 0.158,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash:batch",
+        "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.05,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.075,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-6-astra",
+        "name": "OpenAI: GPT-6 Astra",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-astra:batch",
+        "name": "OpenAI: GPT-6 Astra (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-astra-pro",
+        "name": "OpenAI: GPT-6 Astra Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-6-astra-pro:batch",
+        "name": "OpenAI: GPT-6 Astra Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3.8-max-0902",
+        "name": "Qwen: Qwen3.8 Max (0902)",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.8-max-0902:batch",
+        "name": "Qwen: Qwen3.8 Max (0902) (batch)",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 1.15,
+        "completionPerM": 3.45,
+        "blendedPerM": 1.725,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "meta/muse-spark-1.3-contributor",
+        "name": "Meta: Muse Spark 1.3 Contributor",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 0.1,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.125,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "meta/muse-spark-1.3",
+        "name": "Meta: Muse Spark 1.3",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 1.25,
+        "completionPerM": 4.25,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "google/gemini-3.8-flash",
+        "name": "Google: Gemini 3.8 Flash",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.825,
+        "completionPerM": 4.125,
+        "blendedPerM": 1.65,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.8-flash:batch",
+        "name": "Google: Gemini 3.8 Flash (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.375,
+        "completionPerM": 1.875,
+        "blendedPerM": 0.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5.1",
+        "name": "Anthropic: Claude Fable 5.1",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5.1:batch",
+        "name": "Anthropic: Claude Fable 5.1 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "ibm-granite/granite-4.2-8b",
+        "name": "IBM: Granite 4.2 8B",
+        "provider": "ibm-granite",
+        "contextLength": 131072,
+        "promptPerM": 0.06,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.082,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "tencent/hy4-preview",
+        "name": "Tencent: Hy4 preview",
+        "provider": "tencent",
+        "contextLength": 1048576,
+        "promptPerM": 0.834,
+        "completionPerM": 2.501,
+        "blendedPerM": 1.251,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "~z-ai/glm-flash-latest",
+        "name": "Z.ai: GLM Flash Latest",
+        "provider": "~z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.04,
+        "completionPerM": 0.078,
+        "blendedPerM": 0.05,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "~z-ai/glm-flash-latest:tee",
+        "name": "Z.ai: GLM Flash Latest (TEE)",
+        "provider": "~z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.08,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.185,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen: Qwen3.8 Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.113,
+        "completionPerM": 0.382,
+        "blendedPerM": 0.18,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "Z.ai: GLM 5.3 Flash",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.04,
+        "completionPerM": 0.078,
+        "blendedPerM": 0.05,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash:batch",
+        "name": "Z.ai: GLM 5.3 Flash (batch)",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.023,
+        "completionPerM": 0.068,
+        "blendedPerM": 0.034,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash:tee",
+        "name": "Z.ai: GLM 5.3 Flash (TEE)",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.08,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.185,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "meta/muse-spark-1.2-contributor",
+        "name": "Meta: Muse Spark 1.2 Contributor",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 0.1,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.125,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash-vision-exp",
+        "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.216,
+        "completionPerM": 0.647,
+        "blendedPerM": 0.323,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "tencent/hy-mt2-1.8b",
+        "name": "Tencent: Hy-MT2-1.8B",
+        "provider": "tencent",
+        "contextLength": 8192,
+        "promptPerM": 0.044,
+        "completionPerM": 0.177,
+        "blendedPerM": 0.077,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "tencent/hy-mt2-30b-a3b",
+        "name": "Tencent: Hy-MT2-30B-A3B",
+        "provider": "tencent",
+        "contextLength": 8192,
+        "promptPerM": 0.074,
+        "completionPerM": 0.295,
+        "blendedPerM": 0.129,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "~z-ai/glm-latest",
+        "name": "Z.ai: GLM Latest",
+        "provider": "~z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 1.2,
+        "completionPerM": 4,
+        "blendedPerM": 1.9,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "tencent/hy-mt2-7b",
+        "name": "Tencent: Hy-MT2-7B",
+        "provider": "tencent",
+        "contextLength": 8192,
+        "promptPerM": 0.074,
+        "completionPerM": 0.295,
+        "blendedPerM": 0.129,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.07,
+        "completionPerM": 1.4,
+        "blendedPerM": 0.402,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-5.3:batch",
+        "name": "Z.ai: GLM 5.3 (batch)",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.28,
+        "completionPerM": 1.249,
+        "blendedPerM": 0.522,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen: Qwen3.8 27B",
+        "provider": "qwen",
+        "contextLength": 1024000,
+        "promptPerM": 0.06,
+        "completionPerM": 1.96,
+        "blendedPerM": 0.535,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.8-27b:batch",
+        "name": "Qwen: Qwen3.8 27B (batch)",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.16,
+        "completionPerM": 2,
+        "blendedPerM": 0.62,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemini-3.7-flash",
+        "name": "Google: Gemini 3.7 Flash",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.75,
+        "completionPerM": 3.75,
+        "blendedPerM": 1.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.7-flash:batch",
+        "name": "Google: Gemini 3.7 Flash (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.375,
+        "completionPerM": 1.875,
+        "blendedPerM": 0.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "bytedance-seed/seed-2-1-turbo",
+        "name": "ByteDance Seed: Seed 2.1 Turbo",
+        "provider": "bytedance-seed",
+        "contextLength": 262144,
+        "promptPerM": 0.5,
+        "completionPerM": 2.5,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "Qwen: Qwen3.8 2.4T A95B",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek: DeepSeek V4 Pro 0813",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.157,
+        "completionPerM": 4.4,
+        "blendedPerM": 1.218,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "x-ai/grok-4.6",
+        "name": "SpaceXSI: Grok 4.6",
+        "provider": "x-ai",
+        "contextLength": 500000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.6:batch",
+        "name": "SpaceXSI: Grok 4.6 (batch)",
+        "provider": "x-ai",
+        "contextLength": 500000,
+        "promptPerM": 1.6,
+        "completionPerM": 4.8,
+        "blendedPerM": 2.4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning",
+        "name": "NVIDIA: Nemotron 3.5 Lightning",
+        "provider": "nvidia",
+        "contextLength": 1048576,
+        "promptPerM": 0.06,
+        "completionPerM": 0.16,
+        "blendedPerM": 0.085,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "sakana/sakana-namazu",
+        "name": "Sakana: Sakana Namazu",
+        "provider": "sakana",
+        "contextLength": 262144,
+        "promptPerM": 1.9,
+        "completionPerM": 6,
+        "blendedPerM": 2.925,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "upstage/solar-pro4",
+        "name": "Upstage: Solar Pro 4",
+        "provider": "upstage",
+        "contextLength": 524288,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "meta/muse-glimmer-30b",
+        "name": "Meta: Muse Glimmer 30B",
+        "provider": "meta",
+        "contextLength": 131072,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "meta/muse-glimmer-30b:batch",
+        "name": "Meta: Muse Glimmer 30B (batch)",
+        "provider": "meta",
+        "contextLength": 131072,
+        "promptPerM": 0.24,
+        "completionPerM": 0.96,
+        "blendedPerM": 0.42,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "meta/muse-spark-1.2",
+        "name": "Meta: Muse Spark 1.2",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 1.25,
+        "completionPerM": 4.25,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "~deepseek/deepseek-v4-flash-latest",
+        "name": "DeepSeek: DeepSeek V4 Flash Latest",
+        "provider": "~deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.046,
+        "completionPerM": 0.27,
+        "blendedPerM": 0.102,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "name": "DeepSeek: DeepSeek V4 Flash 0731",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.046,
+        "completionPerM": 0.27,
+        "blendedPerM": 0.102,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash-0731:batch",
+        "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.048,
+        "completionPerM": 0.144,
+        "blendedPerM": 0.072,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "thinkingmachines/inkling-small",
+        "name": "Thinking Machines: Inkling Small",
+        "provider": "thinkingmachines",
+        "contextLength": 524288,
+        "promptPerM": 0.45,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.638,
+        "isOpenWeight": true,
+        "modality": "text+image+audio->text"
+      },
+      {
+        "id": "thinkingmachines/inkling-small:batch",
+        "name": "Thinking Machines: Inkling Small (batch)",
+        "provider": "thinkingmachines",
+        "contextLength": 524288,
+        "promptPerM": 0.36,
+        "completionPerM": 0.96,
+        "blendedPerM": 0.51,
+        "isOpenWeight": true,
+        "modality": "text+image+audio->text"
+      },
+      {
+        "id": "qwen/qwen3.7-flash",
+        "name": "Qwen: Qwen3.7 Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.03,
+        "completionPerM": 0.13,
+        "blendedPerM": 0.055,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "anthropic/claude-opus-5",
+        "name": "Anthropic: Claude Opus 5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-5:batch",
+        "name": "Anthropic: Claude Opus 5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2.5,
+        "completionPerM": 12.5,
+        "blendedPerM": 5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "inclusionai/ling-3.0-flash",
+        "name": "inclusionAI: Ling 3.0 Flash",
+        "provider": "inclusionai",
+        "contextLength": 262144,
+        "promptPerM": 0.021,
+        "completionPerM": 0.063,
+        "blendedPerM": 0.032,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-3.6-flash",
+        "name": "Google: Gemini 3.6 Flash",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.75,
+        "completionPerM": 3.75,
+        "blendedPerM": 1.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.6-flash:batch",
+        "name": "Google: Gemini 3.6 Flash (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.375,
+        "completionPerM": 1.875,
+        "blendedPerM": 0.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.5-flash-lite",
+        "name": "Google: Gemini 3.5 Flash Lite",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 2.5,
+        "blendedPerM": 0.85,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.5-flash-lite:batch",
+        "name": "Google: Gemini 3.5 Flash Lite (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.15,
+        "completionPerM": 1.25,
+        "blendedPerM": 0.425,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "thinkingmachines/inkling",
+        "name": "Thinking Machines: Inkling",
+        "provider": "thinkingmachines",
+        "contextLength": 1048576,
+        "promptPerM": 1,
+        "completionPerM": 4.05,
+        "blendedPerM": 1.763,
+        "isOpenWeight": true,
+        "modality": "text+image+audio->text"
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "name": "MoonshotAI: Kimi K3",
+        "provider": "moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 0.192,
+        "completionPerM": 15.9,
+        "blendedPerM": 4.119,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "moonshotai/kimi-k3:batch",
+        "name": "MoonshotAI: Kimi K3 (batch)",
+        "provider": "moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 2.28,
+        "completionPerM": 11.4,
+        "blendedPerM": 4.56,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "meta/muse-spark-1.1",
+        "name": "Meta: Muse Spark 1.1",
+        "provider": "meta",
+        "contextLength": 1048576,
+        "promptPerM": 1.25,
+        "completionPerM": 4.25,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "openai/gpt-5.6-luna-pro",
+        "name": "OpenAI: GPT-5.6 Luna Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.2,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.45,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-luna-pro:batch",
+        "name": "OpenAI: GPT-5.6 Luna Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.225,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-luna",
+        "name": "OpenAI: GPT-5.6 Luna",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.2,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.45,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-luna:batch",
+        "name": "OpenAI: GPT-5.6 Luna (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.225,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-terra-pro",
+        "name": "OpenAI: GPT-5.6 Terra Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-terra-pro:batch",
+        "name": "OpenAI: GPT-5.6 Terra Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 6,
+        "blendedPerM": 2.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-terra",
+        "name": "OpenAI: GPT-5.6 Terra",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-terra:batch",
+        "name": "OpenAI: GPT-5.6 Terra (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1,
+        "completionPerM": 6,
+        "blendedPerM": 2.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-sol-pro",
+        "name": "OpenAI: GPT-5.6 Sol Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 5,
+        "completionPerM": 30,
+        "blendedPerM": 11.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-sol-pro:batch",
+        "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2.5,
+        "completionPerM": 15,
+        "blendedPerM": 5.625,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-sol",
+        "name": "OpenAI: GPT-5.6 Sol",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 5.5,
+        "completionPerM": 33,
+        "blendedPerM": 12.375,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.6-sol:batch",
+        "name": "OpenAI: GPT-5.6 Sol (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2.5,
+        "completionPerM": 15,
+        "blendedPerM": 5.625,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.5",
+        "name": "SpaceXSI: Grok 4.5",
+        "provider": "x-ai",
+        "contextLength": 500000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~x-ai/grok-latest",
+        "name": "xAI: Grok Latest",
+        "provider": "~x-ai",
+        "contextLength": 500000,
+        "promptPerM": 2,
+        "completionPerM": 6,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "aion-labs/aion-3.0-mini",
+        "name": "AionLabs: Aion-3.0-Mini",
+        "provider": "aion-labs",
+        "contextLength": 131072,
+        "promptPerM": 0.7,
+        "completionPerM": 1.4,
+        "blendedPerM": 0.875,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "aion-labs/aion-3.0",
+        "name": "AionLabs: Aion-3.0",
+        "provider": "aion-labs",
+        "contextLength": 131072,
+        "promptPerM": 3,
+        "completionPerM": 6,
+        "blendedPerM": 3.75,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "tencent/hy3",
+        "name": "Tencent: Hy3",
+        "provider": "tencent",
+        "contextLength": 262144,
+        "promptPerM": 0.132,
+        "completionPerM": 0.528,
+        "blendedPerM": 0.231,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "Anthropic: Claude Sonnet 5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5:batch",
+        "name": "Anthropic: Claude Sonnet 5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite-image",
+        "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 0.25,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.563,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite-image:batch",
+        "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 0.125,
+        "completionPerM": 0.75,
+        "blendedPerM": 0.281,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "sakana/fugu-ultra",
+        "name": "Sakana: Fugu Ultra",
+        "provider": "sakana",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 30,
+        "blendedPerM": 11.25,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-image",
+        "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 0.5,
+        "completionPerM": 3,
+        "blendedPerM": 1.125,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "google/gemini-3-pro-image",
+        "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "z-ai/glm-5.2",
+        "name": "Z.ai: GLM 5.2",
+        "provider": "z-ai",
+        "contextLength": 1048576,
+        "promptPerM": 0.007,
+        "completionPerM": 5.8,
+        "blendedPerM": 1.455,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "MoonshotAI: Kimi K2.7 Code",
+        "provider": "moonshotai",
+        "contextLength": 262144,
+        "promptPerM": 0.63,
+        "completionPerM": 3.5,
+        "blendedPerM": 1.348,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "~anthropic/claude-fable-latest",
+        "name": "Anthropic: Claude Fable Latest",
+        "provider": "~anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 8,
+        "completionPerM": 40,
+        "blendedPerM": 16,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5",
+        "name": "Anthropic: Claude Fable 5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 10,
+        "completionPerM": 50,
+        "blendedPerM": 20,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-fable-5:batch",
+        "name": "Anthropic: Claude Fable 5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "name": "NVIDIA: Nemotron 3 Ultra",
+        "provider": "nvidia",
+        "contextLength": 262144,
+        "promptPerM": 0.25,
+        "completionPerM": 2,
+        "blendedPerM": 0.688,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3.7-plus",
+        "name": "Qwen: Qwen3.7 Plus",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.221,
+        "completionPerM": 0.881,
+        "blendedPerM": 0.386,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "qwen/qwen3.7-plus:batch",
+        "name": "Qwen: Qwen3.7 Plus (batch)",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.23,
+        "completionPerM": 0.92,
+        "blendedPerM": 0.402,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax: MiniMax M3",
+        "provider": "minimax",
+        "contextLength": 1048576,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "minimax/minimax-m3:batch",
+        "name": "MiniMax: MiniMax M3 (batch)",
+        "provider": "minimax",
+        "contextLength": 524288,
+        "promptPerM": 0.224,
+        "completionPerM": 0.88,
+        "blendedPerM": 0.388,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "stepfun/step-3.7-flash",
+        "name": "StepFun: Step 3.7 Flash",
+        "provider": "stepfun",
+        "contextLength": 256000,
+        "promptPerM": 0.2,
+        "completionPerM": 1.15,
+        "blendedPerM": 0.438,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.8",
+        "name": "Anthropic: Claude Opus 4.8",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.8:batch",
+        "name": "Anthropic: Claude Opus 4.8 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2.5,
+        "completionPerM": 12.5,
+        "blendedPerM": 5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3.7-max",
+        "name": "Qwen: Qwen3.7 Max",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 1.475,
+        "completionPerM": 4.425,
+        "blendedPerM": 2.213,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-3.5-flash",
+        "name": "Google: Gemini 3.5 Flash",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 1.5,
+        "completionPerM": 9,
+        "blendedPerM": 3.375,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.5-flash:batch",
+        "name": "Google: Gemini 3.5 Flash (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.75,
+        "completionPerM": 4.5,
+        "blendedPerM": 1.688,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "perceptron/perceptron-mk1",
+        "name": "Perceptron: Perceptron Mk1",
+        "provider": "perceptron",
+        "contextLength": 32768,
+        "promptPerM": 0.15,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.488,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite",
+        "name": "Google: Gemini 3.1 Flash Lite",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.25,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite:batch",
+        "name": "Google: Gemini 3.1 Flash Lite (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.125,
+        "completionPerM": 0.75,
+        "blendedPerM": 0.281,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "openai/gpt-chat-latest",
+        "name": "OpenAI: GPT Chat Latest",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 5,
+        "completionPerM": 30,
+        "blendedPerM": 11.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.3",
+        "name": "SpaceXSI: Grok 4.3",
+        "provider": "x-ai",
+        "contextLength": 1000000,
+        "promptPerM": 1.25,
+        "completionPerM": 2.5,
+        "blendedPerM": 1.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.3:batch",
+        "name": "SpaceXSI: Grok 4.3 (batch)",
+        "provider": "x-ai",
+        "contextLength": 1000000,
+        "promptPerM": 1,
+        "completionPerM": 2,
+        "blendedPerM": 1.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "mistralai/mistral-medium-3-5",
+        "name": "Mistral: Mistral Medium 3.5",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": true,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "mistralai/mistral-medium-3-5:batch",
+        "name": "Mistral: Mistral Medium 3.5 (batch)",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.75,
+        "completionPerM": 3.75,
+        "blendedPerM": 1.5,
+        "isOpenWeight": true,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~anthropic/claude-haiku-latest",
+        "name": "Anthropic: Claude Haiku Latest",
+        "provider": "~anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~openai/gpt-mini-latest",
+        "name": "OpenAI: GPT Mini Latest",
+        "provider": "~openai",
+        "contextLength": 400000,
+        "promptPerM": 0.75,
+        "completionPerM": 4.5,
+        "blendedPerM": 1.688,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "~google/gemini-pro-latest",
+        "name": "Google: Gemini Pro Latest",
+        "provider": "~google",
+        "contextLength": 1048576,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "~moonshotai/kimi-latest",
+        "name": "MoonshotAI: Kimi Latest",
+        "provider": "~moonshotai",
+        "contextLength": 1048576,
+        "promptPerM": 0.145,
+        "completionPerM": 12.289,
+        "blendedPerM": 3.181,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "~google/gemini-flash-latest",
+        "name": "Google: Gemini Flash Latest",
+        "provider": "~google",
+        "contextLength": 1048576,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "~anthropic/claude-sonnet-latest",
+        "name": "Anthropic: Claude Sonnet Latest",
+        "provider": "~anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2,
+        "completionPerM": 10,
+        "blendedPerM": 4,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3.5-plus-20260420",
+        "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.3,
+        "completionPerM": 1.8,
+        "blendedPerM": 0.675,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.6-flash",
+        "name": "Qwen: Qwen3.6 Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.188,
+        "completionPerM": 1.125,
+        "blendedPerM": 0.422,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.6-35b-a3b",
+        "name": "Qwen: Qwen3.6 35B A3B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.115,
+        "completionPerM": 0.864,
+        "blendedPerM": 0.302,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.6-27b",
+        "name": "Qwen: Qwen3.6 27B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.25,
+        "completionPerM": 2.43,
+        "blendedPerM": 0.795,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "openai/gpt-5.5-pro",
+        "name": "OpenAI: GPT-5.5 Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 30,
+        "completionPerM": 180,
+        "blendedPerM": 67.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.5-pro:batch",
+        "name": "OpenAI: GPT-5.5 Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 15,
+        "completionPerM": 90,
+        "blendedPerM": 33.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.5",
+        "name": "OpenAI: GPT-5.5",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 5,
+        "completionPerM": 30,
+        "blendedPerM": 11.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.5:batch",
+        "name": "OpenAI: GPT-5.5 (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2.5,
+        "completionPerM": 15,
+        "blendedPerM": 5.625,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.828,
+        "completionPerM": 1.543,
+        "blendedPerM": 1.007,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "provider": "deepseek",
+        "contextLength": 1048576,
+        "promptPerM": 0.09,
+        "completionPerM": 0.18,
+        "blendedPerM": 0.113,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-5.4-image-2",
+        "name": "OpenAI: GPT-5.4 Image 2",
+        "provider": "openai",
+        "contextLength": 272000,
+        "promptPerM": 8,
+        "completionPerM": 15,
+        "blendedPerM": 9.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text+image"
+      },
+      {
+        "id": "~anthropic/claude-opus-latest",
+        "name": "Anthropic: Claude Opus Latest",
+        "provider": "~anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 4,
+        "completionPerM": 20,
+        "blendedPerM": 8,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "MoonshotAI: Kimi K2.6",
+        "provider": "moonshotai",
+        "contextLength": 262144,
+        "promptPerM": 0.95,
+        "completionPerM": 4,
+        "blendedPerM": 1.713,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.7",
+        "name": "Anthropic: Claude Opus 4.7",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.7:batch",
+        "name": "Anthropic: Claude Opus 4.7 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2.5,
+        "completionPerM": 12.5,
+        "blendedPerM": 5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "z-ai/glm-5.1",
+        "name": "Z.ai: GLM 5.1",
+        "provider": "z-ai",
+        "contextLength": 204800,
+        "promptPerM": 1.4,
+        "completionPerM": 4.4,
+        "blendedPerM": 2.15,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-5.1:tee",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "provider": "z-ai",
+        "contextLength": 202752,
+        "promptPerM": 0.85,
+        "completionPerM": 2.75,
+        "blendedPerM": 1.325,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Google: Gemma 4 26B A4B ",
+        "provider": "google",
+        "contextLength": 262144,
+        "promptPerM": 0.045,
+        "completionPerM": 0.163,
+        "blendedPerM": 0.074,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:tee",
+        "name": "Google: Gemma 4 26B A4B  (TEE)",
+        "provider": "google",
+        "contextLength": 262144,
+        "promptPerM": 0.045,
+        "completionPerM": 0.165,
+        "blendedPerM": 0.075,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "name": "Google: Gemma 4 31B",
+        "provider": "google",
+        "contextLength": 262144,
+        "promptPerM": 0.2,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.25,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.6-plus",
+        "name": "Qwen: Qwen3.6 Plus",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.325,
+        "completionPerM": 1.95,
+        "blendedPerM": 0.731,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "z-ai/glm-5v-turbo",
+        "name": "Z.ai: GLM 5V Turbo",
+        "provider": "z-ai",
+        "contextLength": 202752,
+        "promptPerM": 1.2,
+        "completionPerM": 4,
+        "blendedPerM": 1.9,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "x-ai/grok-4.20-multi-agent",
+        "name": "SpaceXSI: Grok 4.20 Multi-Agent",
+        "provider": "x-ai",
+        "contextLength": 2000000,
+        "promptPerM": 1.25,
+        "completionPerM": 2.5,
+        "blendedPerM": 1.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "x-ai/grok-4.20",
+        "name": "SpaceXSI: Grok 4.20",
+        "provider": "x-ai",
+        "contextLength": 2000000,
+        "promptPerM": 1.25,
+        "completionPerM": 2.5,
+        "blendedPerM": 1.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "rekaai/reka-edge",
+        "name": "Reka Edge",
+        "provider": "rekaai",
+        "contextLength": 16384,
+        "promptPerM": 0.1,
+        "completionPerM": 0.1,
+        "blendedPerM": 0.1,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "minimax/minimax-m2.7",
+        "name": "MiniMax: MiniMax M2.7",
+        "provider": "minimax",
+        "contextLength": 196608,
+        "promptPerM": 0.6,
+        "completionPerM": 1.8,
+        "blendedPerM": 0.9,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-5.4-nano",
+        "name": "OpenAI: GPT-5.4 Nano",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.2,
+        "completionPerM": 1.25,
+        "blendedPerM": 0.463,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4-nano:batch",
+        "name": "OpenAI: GPT-5.4 Nano (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.625,
+        "blendedPerM": 0.231,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4-mini",
+        "name": "OpenAI: GPT-5.4 Mini",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.75,
+        "completionPerM": 4.5,
+        "blendedPerM": 1.688,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4-mini:batch",
+        "name": "OpenAI: GPT-5.4 Mini (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.375,
+        "completionPerM": 2.25,
+        "blendedPerM": 0.844,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "mistralai/mistral-small-2603",
+        "name": "Mistral: Mistral Small 4",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/mistral-small-2603:batch",
+        "name": "Mistral: Mistral Small 4 (batch)",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.075,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.131,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "z-ai/glm-5-turbo",
+        "name": "Z.ai: GLM 5 Turbo",
+        "provider": "z-ai",
+        "contextLength": 202752,
+        "promptPerM": 1.2,
+        "completionPerM": 4,
+        "blendedPerM": 1.9,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "nvidia/nemotron-3-super-120b-a12b",
+        "name": "NVIDIA: Nemotron 3 Super",
+        "provider": "nvidia",
+        "contextLength": 262144,
+        "promptPerM": 0.075,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.156,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "bytedance-seed/seed-2.0-lite",
+        "name": "ByteDance Seed: Seed-2.0-Lite",
+        "provider": "bytedance-seed",
+        "contextLength": 262144,
+        "promptPerM": 0.25,
+        "completionPerM": 2,
+        "blendedPerM": 0.688,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.5-9b",
+        "name": "Qwen: Qwen3.5-9B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.085,
+        "completionPerM": 0.125,
+        "blendedPerM": 0.095,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "openai/gpt-5.4-pro",
+        "name": "OpenAI: GPT-5.4 Pro",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 30,
+        "completionPerM": 180,
+        "blendedPerM": 67.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4-pro:batch",
+        "name": "OpenAI: GPT-5.4 Pro (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 15,
+        "completionPerM": 90,
+        "blendedPerM": 33.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4",
+        "name": "OpenAI: GPT-5.4",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 2.5,
+        "completionPerM": 15,
+        "blendedPerM": 5.625,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.4:batch",
+        "name": "OpenAI: GPT-5.4 (batch)",
+        "provider": "openai",
+        "contextLength": 1050000,
+        "promptPerM": 1.25,
+        "completionPerM": 7.5,
+        "blendedPerM": 2.813,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite-preview",
+        "name": "Google: Gemini 3.1 Flash Lite Preview",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.25,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "bytedance-seed/seed-2.0-mini",
+        "name": "ByteDance Seed: Seed-2.0-Mini",
+        "provider": "bytedance-seed",
+        "contextLength": 262144,
+        "promptPerM": 0.1,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.175,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemini-3.1-flash-image-preview",
+        "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 0.5,
+        "completionPerM": 3,
+        "blendedPerM": 1.125,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "qwen/qwen3.5-35b-a3b",
+        "name": "Qwen: Qwen3.5-35B-A3B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.14,
+        "completionPerM": 1,
+        "blendedPerM": 0.355,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.5-27b",
+        "name": "Qwen: Qwen3.5-27B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.26,
+        "completionPerM": 2.6,
+        "blendedPerM": 0.845,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.5-122b-a10b",
+        "name": "Qwen: Qwen3.5-122B-A10B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.26,
+        "completionPerM": 2.08,
+        "blendedPerM": 0.715,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.5-flash-02-23",
+        "name": "Qwen: Qwen3.5-Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.065,
+        "completionPerM": 0.26,
+        "blendedPerM": 0.114,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "google/gemini-3.1-pro-preview-customtools",
+        "name": "Google: Gemini 3.1 Pro Preview Custom Tools",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "openai/gpt-5.3-codex",
+        "name": "OpenAI: GPT-5.3-Codex",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.75,
+        "completionPerM": 14,
+        "blendedPerM": 4.813,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "aion-labs/aion-2.0",
+        "name": "AionLabs: Aion-2.0",
+        "provider": "aion-labs",
+        "contextLength": 131072,
+        "promptPerM": 0.8,
+        "completionPerM": 1.6,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-3.1-pro-preview",
+        "name": "Google: Gemini 3.1 Pro Preview",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3.1-pro-preview:batch",
+        "name": "Google: Gemini 3.1 Pro Preview (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 1,
+        "completionPerM": 6,
+        "blendedPerM": 2.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-4.6",
+        "name": "Anthropic: Claude Sonnet 4.6",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-4.6:batch",
+        "name": "Anthropic: Claude Sonnet 4.6 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 1.5,
+        "completionPerM": 7.5,
+        "blendedPerM": 3,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3.5-plus-02-15",
+        "name": "Qwen: Qwen3.5 Plus 2026-02-15",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.26,
+        "completionPerM": 1.56,
+        "blendedPerM": 0.585,
+        "isOpenWeight": false,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "qwen/qwen3.5-397b-a17b",
+        "name": "Qwen: Qwen3.5 397B A17B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.5,
+        "completionPerM": 3.6,
+        "blendedPerM": 1.275,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "minimax/minimax-m2.5",
+        "name": "MiniMax: MiniMax M2.5",
+        "provider": "minimax",
+        "contextLength": 65536,
+        "promptPerM": 0.3,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.525,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-5",
+        "name": "Z.ai: GLM 5",
+        "provider": "z-ai",
+        "contextLength": 204800,
+        "promptPerM": 1,
+        "completionPerM": 3.2,
+        "blendedPerM": 1.55,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.6",
+        "name": "Anthropic: Claude Opus 4.6",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.6:batch",
+        "name": "Anthropic: Claude Opus 4.6 (batch)",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 2.5,
+        "completionPerM": 12.5,
+        "blendedPerM": 5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3-coder-next",
+        "name": "Qwen: Qwen3 Coder Next",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.12,
+        "completionPerM": 0.8,
+        "blendedPerM": 0.29,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "moonshotai/kimi-k2.5",
+        "name": "MoonshotAI: Kimi K2.5",
+        "provider": "moonshotai",
+        "contextLength": 262144,
+        "promptPerM": 0.5,
+        "completionPerM": 2.5,
+        "blendedPerM": 1,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "writer/palmyra-x5",
+        "name": "Writer: Palmyra X5",
+        "provider": "writer",
+        "contextLength": 1040000,
+        "promptPerM": 0.6,
+        "completionPerM": 6,
+        "blendedPerM": 1.95,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-audio",
+        "name": "OpenAI: GPT Audio",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": false,
+        "modality": "text+audio->text+audio"
+      },
+      {
+        "id": "openai/gpt-audio-mini",
+        "name": "OpenAI: GPT Audio Mini",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 0.6,
+        "completionPerM": 2.4,
+        "blendedPerM": 1.05,
+        "isOpenWeight": false,
+        "modality": "text+audio->text+audio"
+      },
+      {
+        "id": "z-ai/glm-4.7-flash",
+        "name": "Z.ai: GLM 4.7 Flash",
+        "provider": "z-ai",
+        "contextLength": 131072,
+        "promptPerM": 0.061,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.145,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-5.2-codex",
+        "name": "OpenAI: GPT-5.2-Codex",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.75,
+        "completionPerM": 14,
+        "blendedPerM": 4.813,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "z-ai/glm-4.7",
+        "name": "Z.ai: GLM 4.7",
+        "provider": "z-ai",
+        "contextLength": 202752,
+        "promptPerM": 0.4,
+        "completionPerM": 1.75,
+        "blendedPerM": 0.738,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemini-3-flash-preview",
+        "name": "Google: Gemini 3 Flash Preview",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.5,
+        "completionPerM": 3,
+        "blendedPerM": 1.125,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "google/gemini-3-flash-preview:batch",
+        "name": "Google: Gemini 3 Flash Preview (batch)",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.25,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.563,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-30b-a3b",
+        "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+        "provider": "nvidia",
+        "contextLength": 262144,
+        "promptPerM": 0.06,
+        "completionPerM": 0.24,
+        "blendedPerM": 0.105,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-5.2-chat",
+        "name": "OpenAI: GPT-5.2 Chat",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 1.75,
+        "completionPerM": 14,
+        "blendedPerM": 4.813,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.2-pro",
+        "name": "OpenAI: GPT-5.2 Pro",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 21,
+        "completionPerM": 168,
+        "blendedPerM": 57.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.2-pro:batch",
+        "name": "OpenAI: GPT-5.2 Pro (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 10.5,
+        "completionPerM": 84,
+        "blendedPerM": 28.875,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.2",
+        "name": "OpenAI: GPT-5.2",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.75,
+        "completionPerM": 14,
+        "blendedPerM": 4.813,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.2:batch",
+        "name": "OpenAI: GPT-5.2 (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.875,
+        "completionPerM": 7,
+        "blendedPerM": 2.406,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "relace/relace-search",
+        "name": "Relace: Relace Search",
+        "provider": "relace",
+        "contextLength": 256000,
+        "promptPerM": 1,
+        "completionPerM": 3,
+        "blendedPerM": 1.5,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-4.6v",
+        "name": "Z.ai: GLM 4.6V",
+        "provider": "z-ai",
+        "contextLength": 131072,
+        "promptPerM": 0.3,
+        "completionPerM": 0.9,
+        "blendedPerM": 0.45,
+        "isOpenWeight": true,
+        "modality": "text+image+video->text"
+      },
+      {
+        "id": "openai/gpt-5.1-codex-max",
+        "name": "OpenAI: GPT-5.1-Codex-Max",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.25,
+        "completionPerM": 10,
+        "blendedPerM": 3.438,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "amazon/nova-2-lite-v1",
+        "name": "Amazon: Nova 2 Lite",
+        "provider": "amazon",
+        "contextLength": 1000000,
+        "promptPerM": 0.33,
+        "completionPerM": 2.75,
+        "blendedPerM": 0.935,
+        "isOpenWeight": false,
+        "modality": "text+image+file+video->text"
+      },
+      {
+        "id": "mistralai/ministral-14b-2512",
+        "name": "Mistral: Ministral 3 14B 2512",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.2,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.2,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/ministral-8b-2512",
+        "name": "Mistral: Ministral 3 8B 2512",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.15,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.15,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/ministral-8b-2512:batch",
+        "name": "Mistral: Ministral 3 8B 2512 (batch)",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.075,
+        "completionPerM": 0.075,
+        "blendedPerM": 0.075,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/ministral-3b-2512",
+        "name": "Mistral: Ministral 3 3B 2512",
+        "provider": "mistralai",
+        "contextLength": 131072,
+        "promptPerM": 0.1,
+        "completionPerM": 0.1,
+        "blendedPerM": 0.1,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/mistral-large-2512",
+        "name": "Mistral: Mistral Large 3 2512",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.5,
+        "completionPerM": 1.5,
+        "blendedPerM": 0.75,
+        "isOpenWeight": true,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "mistralai/mistral-large-2512:batch",
+        "name": "Mistral: Mistral Large 3 2512 (batch)",
+        "provider": "mistralai",
+        "contextLength": 262144,
+        "promptPerM": 0.25,
+        "completionPerM": 0.75,
+        "blendedPerM": 0.375,
+        "isOpenWeight": true,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "deepseek/deepseek-v3.2",
+        "name": "DeepSeek: DeepSeek V3.2",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.28,
+        "completionPerM": 0.42,
+        "blendedPerM": 0.315,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.5",
+        "name": "Anthropic: Claude Opus 4.5",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 5,
+        "completionPerM": 25,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.5:batch",
+        "name": "Anthropic: Claude Opus 4.5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 2.5,
+        "completionPerM": 12.5,
+        "blendedPerM": 5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemini-3-pro-image-preview",
+        "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+        "provider": "google",
+        "contextLength": 65536,
+        "promptPerM": 2,
+        "completionPerM": 12,
+        "blendedPerM": 4.5,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "openai/gpt-5.1",
+        "name": "OpenAI: GPT-5.1",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.25,
+        "completionPerM": 10,
+        "blendedPerM": 3.438,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.1:batch",
+        "name": "OpenAI: GPT-5.1 (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.625,
+        "completionPerM": 5,
+        "blendedPerM": 1.719,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5.1-codex",
+        "name": "OpenAI: GPT-5.1-Codex",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.25,
+        "completionPerM": 10,
+        "blendedPerM": 3.438,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-5.1-codex-mini",
+        "name": "OpenAI: GPT-5.1-Codex-Mini",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.25,
+        "completionPerM": 2,
+        "blendedPerM": 0.688,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "perplexity/sonar-pro-search",
+        "name": "Perplexity: Sonar Pro Search",
+        "provider": "perplexity",
+        "contextLength": 200000,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "mistralai/voxtral-small-24b-2507",
+        "name": "Mistral: Voxtral Small 24B 2507",
+        "provider": "mistralai",
+        "contextLength": 32768,
+        "promptPerM": 0.1,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.15,
+        "isOpenWeight": true,
+        "modality": "text+file+audio->text"
+      },
+      {
+        "id": "openai/gpt-oss-safeguard-20b",
+        "name": "OpenAI: gpt-oss-safeguard-20b",
+        "provider": "openai",
+        "contextLength": 131072,
+        "promptPerM": 0.17,
+        "completionPerM": 0.36,
+        "blendedPerM": 0.218,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "Anthropic: Claude Haiku 4.5",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 1,
+        "completionPerM": 5,
+        "blendedPerM": 2,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-haiku-4.5:batch",
+        "name": "Anthropic: Claude Haiku 4.5 (batch)",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 0.5,
+        "completionPerM": 2.5,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen3-vl-8b-instruct",
+        "name": "Qwen: Qwen3 VL 8B Instruct",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.25,
+        "completionPerM": 0.75,
+        "blendedPerM": 0.375,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-5-image",
+        "name": "OpenAI: GPT-5 Image",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 10,
+        "completionPerM": 10,
+        "blendedPerM": 10,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text+image"
+      },
+      {
+        "id": "google/gemini-2.5-flash-image",
+        "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
+        "provider": "google",
+        "contextLength": 32768,
+        "promptPerM": 0.3,
+        "completionPerM": 2.5,
+        "blendedPerM": 0.85,
+        "isOpenWeight": false,
+        "modality": "text+image->text+image"
+      },
+      {
+        "id": "qwen/qwen3-vl-30b-a3b-instruct",
+        "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-5-pro",
+        "name": "OpenAI: GPT-5 Pro",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 15,
+        "completionPerM": 120,
+        "blendedPerM": 41.25,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5-pro:batch",
+        "name": "OpenAI: GPT-5 Pro (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 7.5,
+        "completionPerM": 60,
+        "blendedPerM": 20.625,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "z-ai/glm-4.6",
+        "name": "Z.ai: GLM 4.6",
+        "provider": "z-ai",
+        "contextLength": 202752,
+        "promptPerM": 0.5,
+        "completionPerM": 2,
+        "blendedPerM": 0.875,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-sonnet-4.5",
+        "name": "Anthropic: Claude Sonnet 4.5",
+        "provider": "anthropic",
+        "contextLength": 1000000,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "deepseek/deepseek-v3.2-exp",
+        "name": "DeepSeek: DeepSeek V3.2 Exp",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.27,
+        "completionPerM": 0.41,
+        "blendedPerM": 0.305,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "thedrummer/cydonia-24b-v4.1",
+        "name": "TheDrummer: Cydonia 24B V4.1",
+        "provider": "thedrummer",
+        "contextLength": 131072,
+        "promptPerM": 0.3,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.35,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "relace/relace-apply-3",
+        "name": "Relace: Relace Apply 3",
+        "provider": "relace",
+        "contextLength": 256000,
+        "promptPerM": 0.85,
+        "completionPerM": 1.25,
+        "blendedPerM": 0.95,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-vl-235b-a22b-instruct",
+        "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.21,
+        "completionPerM": 1.9,
+        "blendedPerM": 0.633,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "deepseek/deepseek-v3.1-terminus",
+        "name": "DeepSeek: DeepSeek V3.1 Terminus",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.27,
+        "completionPerM": 1,
+        "blendedPerM": 0.453,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-coder-flash",
+        "name": "Qwen: Qwen3 Coder Flash",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.195,
+        "completionPerM": 0.975,
+        "blendedPerM": 0.39,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-next-80b-a3b-instruct",
+        "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.1,
+        "completionPerM": 1.1,
+        "blendedPerM": 0.35,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "nousresearch/hermes-4-405b",
+        "name": "Nous: Hermes 4 405B",
+        "provider": "nousresearch",
+        "contextLength": 131072,
+        "promptPerM": 1,
+        "completionPerM": 3,
+        "blendedPerM": 1.5,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-chat-v3.1",
+        "name": "DeepSeek: DeepSeek V3.1",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.25,
+        "completionPerM": 0.95,
+        "blendedPerM": 0.425,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-4.5v",
+        "name": "Z.ai: GLM 4.5V",
+        "provider": "z-ai",
+        "contextLength": 65536,
+        "promptPerM": 0.6,
+        "completionPerM": 1.8,
+        "blendedPerM": 0.9,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-5",
+        "name": "OpenAI: GPT-5",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 1.25,
+        "completionPerM": 10,
+        "blendedPerM": 3.438,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5:batch",
+        "name": "OpenAI: GPT-5 (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.625,
+        "completionPerM": 5,
+        "blendedPerM": 1.719,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5-mini",
+        "name": "OpenAI: GPT-5 Mini",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.25,
+        "completionPerM": 2,
+        "blendedPerM": 0.688,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5-mini:batch",
+        "name": "OpenAI: GPT-5 Mini (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.125,
+        "completionPerM": 1,
+        "blendedPerM": 0.344,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5-nano",
+        "name": "OpenAI: GPT-5 Nano",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.05,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.137,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-5-nano:batch",
+        "name": "OpenAI: GPT-5 Nano (batch)",
+        "provider": "openai",
+        "contextLength": 400000,
+        "promptPerM": 0.025,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.069,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "provider": "openai",
+        "contextLength": 131072,
+        "promptPerM": 0.09,
+        "completionPerM": 0.36,
+        "blendedPerM": 0.158,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-oss-120b:batch",
+        "name": "OpenAI: gpt-oss-120b (batch)",
+        "provider": "openai",
+        "contextLength": 131072,
+        "promptPerM": 0.03,
+        "completionPerM": 0.136,
+        "blendedPerM": 0.056,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-oss-20b",
+        "name": "OpenAI: gpt-oss-20b",
+        "provider": "openai",
+        "contextLength": 131072,
+        "promptPerM": 0.03,
+        "completionPerM": 0.13,
+        "blendedPerM": 0.055,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-oss-20b:batch",
+        "name": "OpenAI: gpt-oss-20b (batch)",
+        "provider": "openai",
+        "contextLength": 131072,
+        "promptPerM": 0.024,
+        "completionPerM": 0.112,
+        "blendedPerM": 0.046,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.1",
+        "name": "Anthropic: Claude Opus 4.1",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 15,
+        "completionPerM": 75,
+        "blendedPerM": 30,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "anthropic/claude-opus-4.1:batch",
+        "name": "Anthropic: Claude Opus 4.1 (batch)",
+        "provider": "anthropic",
+        "contextLength": 200000,
+        "promptPerM": 7.5,
+        "completionPerM": 37.5,
+        "blendedPerM": 15,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "mistralai/codestral-2508",
+        "name": "Mistral: Codestral 2508",
+        "provider": "mistralai",
+        "contextLength": 256000,
+        "promptPerM": 0.3,
+        "completionPerM": 0.9,
+        "blendedPerM": 0.45,
+        "isOpenWeight": false,
+        "modality": "text+file->text"
+      },
+      {
+        "id": "mistralai/codestral-2508:batch",
+        "name": "Mistral: Codestral 2508 (batch)",
+        "provider": "mistralai",
+        "contextLength": 256000,
+        "promptPerM": 0.15,
+        "completionPerM": 0.45,
+        "blendedPerM": 0.225,
+        "isOpenWeight": false,
+        "modality": "text+file->text"
+      },
+      {
+        "id": "qwen/qwen3-coder-30b-a3b-instruct",
+        "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.07,
+        "completionPerM": 0.28,
+        "blendedPerM": 0.123,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-30b-a3b-instruct-2507",
+        "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.1,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.15,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-4.5",
+        "name": "Z.ai: GLM 4.5",
+        "provider": "z-ai",
+        "contextLength": 131072,
+        "promptPerM": 0.6,
+        "completionPerM": 2.2,
+        "blendedPerM": 1,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "z-ai/glm-4.5-air",
+        "name": "Z.ai: GLM 4.5 Air",
+        "provider": "z-ai",
+        "contextLength": 131072,
+        "promptPerM": 0.2,
+        "completionPerM": 1.1,
+        "blendedPerM": 0.425,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-coder",
+        "name": "Qwen: Qwen3 Coder 480B A35B",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.3,
+        "completionPerM": 1,
+        "blendedPerM": 0.475,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "bytedance/ui-tars-1.5-7b",
+        "name": "ByteDance: UI-TARS 7B ",
+        "provider": "bytedance",
+        "contextLength": 128000,
+        "promptPerM": 0.1,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.125,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemini-2.5-flash-lite",
+        "name": "Google: Gemini 2.5 Flash Lite",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 0.1,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.175,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio+video->text"
+      },
+      {
+        "id": "qwen/qwen3-235b-a22b-2507",
+        "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+        "provider": "qwen",
+        "contextLength": 262144,
+        "promptPerM": 0.14,
+        "completionPerM": 0.8,
+        "blendedPerM": 0.305,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "name": "Venice: Uncensored",
+        "provider": "cognitivecomputations",
+        "contextLength": 128000,
+        "promptPerM": 0.2,
+        "completionPerM": 0.9,
+        "blendedPerM": 0.375,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "tngtech/deepseek-r1t2-chimera",
+        "name": "TNG: DeepSeek R1T2 Chimera",
+        "provider": "tngtech",
+        "contextLength": 131072,
+        "promptPerM": 1,
+        "completionPerM": 2.625,
+        "blendedPerM": 1.406,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "morph/morph-v3-large",
+        "name": "Morph: Morph V3 Large",
+        "provider": "morph",
+        "contextLength": 262144,
+        "promptPerM": 0.9,
+        "completionPerM": 1.9,
+        "blendedPerM": 1.15,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "morph/morph-v3-large:batch",
+        "name": "Morph: Morph V3 Large (batch)",
+        "provider": "morph",
+        "contextLength": 262144,
+        "promptPerM": 0.45,
+        "completionPerM": 0.95,
+        "blendedPerM": 0.575,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "morph/morph-v3-fast",
+        "name": "Morph: Morph V3 Fast",
+        "provider": "morph",
+        "contextLength": 262144,
+        "promptPerM": 0.8,
+        "completionPerM": 1.2,
+        "blendedPerM": 0.9,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "morph/morph-v3-fast:batch",
+        "name": "Morph: Morph V3 Fast (batch)",
+        "provider": "morph",
+        "contextLength": 81920,
+        "promptPerM": 0.4,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.45,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "mistralai/mistral-small-3.2-24b-instruct",
+        "name": "Mistral: Mistral Small 3.2 24B",
+        "provider": "mistralai",
+        "contextLength": 131072,
+        "promptPerM": 0.075,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.106,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/o3-pro",
+        "name": "OpenAI: o3 Pro",
+        "provider": "openai",
+        "contextLength": 200000,
+        "promptPerM": 20,
+        "completionPerM": 80,
+        "blendedPerM": 35,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemini-2.5-pro-preview",
+        "name": "Google: Gemini 2.5 Pro Preview 06-05",
+        "provider": "google",
+        "contextLength": 1048576,
+        "promptPerM": 1.25,
+        "completionPerM": 10,
+        "blendedPerM": 3.438,
+        "isOpenWeight": false,
+        "modality": "text+image+file+audio->text"
+      },
+      {
+        "id": "deepseek/deepseek-r1-0528",
+        "name": "DeepSeek: R1 0528",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.5,
+        "completionPerM": 2.15,
+        "blendedPerM": 0.913,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "meta-llama/llama-guard-4-12b",
+        "name": "Meta: Llama Guard 4 12B",
+        "provider": "meta-llama",
+        "contextLength": 163840,
+        "promptPerM": 0.18,
+        "completionPerM": 0.18,
+        "blendedPerM": 0.18,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "qwen/qwen3-30b-a3b",
+        "name": "Qwen: Qwen3 30B A3B",
+        "provider": "qwen",
+        "contextLength": 40960,
+        "promptPerM": 0.12,
+        "completionPerM": 0.5,
+        "blendedPerM": 0.215,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-14b",
+        "name": "Qwen: Qwen3 14B",
+        "provider": "qwen",
+        "contextLength": 40960,
+        "promptPerM": 0.12,
+        "completionPerM": 0.24,
+        "blendedPerM": 0.15,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen3-32b",
+        "name": "Qwen: Qwen3 32B",
+        "provider": "qwen",
+        "contextLength": 131072,
+        "promptPerM": 0.08,
+        "completionPerM": 0.28,
+        "blendedPerM": 0.13,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/o3",
+        "name": "OpenAI: o3",
+        "provider": "openai",
+        "contextLength": 200000,
+        "promptPerM": 2,
+        "completionPerM": 8,
+        "blendedPerM": 3.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/o3:batch",
+        "name": "OpenAI: o3 (batch)",
+        "provider": "openai",
+        "contextLength": 200000,
+        "promptPerM": 1,
+        "completionPerM": 4,
+        "blendedPerM": 1.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4.1",
+        "name": "OpenAI: GPT-4.1",
+        "provider": "openai",
+        "contextLength": 1047576,
+        "promptPerM": 2,
+        "completionPerM": 8,
+        "blendedPerM": 3.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4.1:batch",
+        "name": "OpenAI: GPT-4.1 (batch)",
+        "provider": "openai",
+        "contextLength": 1047576,
+        "promptPerM": 1,
+        "completionPerM": 4,
+        "blendedPerM": 1.75,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4.1-mini",
+        "name": "OpenAI: GPT-4.1 Mini",
+        "provider": "openai",
+        "contextLength": 1047576,
+        "promptPerM": 0.4,
+        "completionPerM": 1.6,
+        "blendedPerM": 0.7,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4.1-mini:batch",
+        "name": "OpenAI: GPT-4.1 Mini (batch)",
+        "provider": "openai",
+        "contextLength": 1047576,
+        "promptPerM": 0.2,
+        "completionPerM": 0.8,
+        "blendedPerM": 0.35,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4.1-nano",
+        "name": "OpenAI: GPT-4.1 Nano",
+        "provider": "openai",
+        "contextLength": 1047576,
+        "promptPerM": 0.1,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.175,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "meta-llama/llama-4-maverick",
+        "name": "Meta: Llama 4 Maverick",
+        "provider": "meta-llama",
+        "contextLength": 524288,
+        "promptPerM": 0.35,
+        "completionPerM": 1,
+        "blendedPerM": 0.513,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "meta-llama/llama-4-scout",
+        "name": "Meta: Llama 4 Scout",
+        "provider": "meta-llama",
+        "contextLength": 1310720,
+        "promptPerM": 0.1,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.15,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "deepseek/deepseek-chat-v3-0324",
+        "name": "DeepSeek: DeepSeek V3 0324",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.25,
+        "completionPerM": 1,
+        "blendedPerM": 0.438,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "mistralai/mistral-small-3.1-24b-instruct",
+        "name": "Mistral: Mistral Small 3.1 24B",
+        "provider": "mistralai",
+        "contextLength": 128000,
+        "promptPerM": 0.351,
+        "completionPerM": 0.555,
+        "blendedPerM": 0.402,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemma-3-4b-it",
+        "name": "Google: Gemma 3 4B",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 0.04,
+        "completionPerM": 0.05,
+        "blendedPerM": 0.042,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "google/gemma-3-12b-it",
+        "name": "Google: Gemma 3 12B",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 0.05,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.075,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "cohere/command-a",
+        "name": "Cohere: Command A",
+        "provider": "cohere",
+        "contextLength": 256000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "rekaai/reka-flash-3",
+        "name": "Reka Flash 3",
+        "provider": "rekaai",
+        "contextLength": 65536,
+        "promptPerM": 0.1,
+        "completionPerM": 0.2,
+        "blendedPerM": 0.125,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "google/gemma-3-27b-it",
+        "name": "Google: Gemma 3 27B",
+        "provider": "google",
+        "contextLength": 131072,
+        "promptPerM": 0.08,
+        "completionPerM": 0.16,
+        "blendedPerM": 0.1,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "thedrummer/skyfall-36b-v2",
+        "name": "TheDrummer: Skyfall 36B V2",
+        "provider": "thedrummer",
+        "contextLength": 32768,
+        "promptPerM": 0.55,
+        "completionPerM": 0.8,
+        "blendedPerM": 0.613,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "perplexity/sonar-reasoning-pro",
+        "name": "Perplexity: Sonar Reasoning Pro",
+        "provider": "perplexity",
+        "contextLength": 128000,
+        "promptPerM": 2,
+        "completionPerM": 8,
+        "blendedPerM": 3.5,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "perplexity/sonar-pro",
+        "name": "Perplexity: Sonar Pro",
+        "provider": "perplexity",
+        "contextLength": 200000,
+        "promptPerM": 3,
+        "completionPerM": 15,
+        "blendedPerM": 6,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "perplexity/sonar-deep-research",
+        "name": "Perplexity: Sonar Deep Research",
+        "provider": "perplexity",
+        "contextLength": 128000,
+        "promptPerM": 2,
+        "completionPerM": 8,
+        "blendedPerM": 3.5,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "aion-labs/aion-rp-llama-3.1-8b",
+        "name": "AionLabs: Aion-RP 1.0 (8B)",
+        "provider": "aion-labs",
+        "contextLength": 32768,
+        "promptPerM": 0.8,
+        "completionPerM": 1.6,
+        "blendedPerM": 1,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen2.5-vl-72b-instruct",
+        "name": "Qwen: Qwen2.5 VL 72B Instruct",
+        "provider": "qwen",
+        "contextLength": 128000,
+        "promptPerM": 0.8,
+        "completionPerM": 1,
+        "blendedPerM": 0.85,
+        "isOpenWeight": true,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "qwen/qwen-plus",
+        "name": "Qwen: Qwen-Plus",
+        "provider": "qwen",
+        "contextLength": 1000000,
+        "promptPerM": 0.26,
+        "completionPerM": 0.78,
+        "blendedPerM": 0.39,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "mistralai/mistral-small-24b-instruct-2501",
+        "name": "Mistral: Mistral Small 3",
+        "provider": "mistralai",
+        "contextLength": 32768,
+        "promptPerM": 0.05,
+        "completionPerM": 0.08,
+        "blendedPerM": 0.057,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "perplexity/sonar",
+        "name": "Perplexity: Sonar",
+        "provider": "perplexity",
+        "contextLength": 127072,
+        "promptPerM": 1,
+        "completionPerM": 1,
+        "blendedPerM": 1,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "microsoft/phi-4",
+        "name": "Microsoft: Phi 4",
+        "provider": "microsoft",
+        "contextLength": 16384,
+        "promptPerM": 0.07,
+        "completionPerM": 0.14,
+        "blendedPerM": 0.088,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "deepseek/deepseek-chat",
+        "name": "DeepSeek: DeepSeek V3",
+        "provider": "deepseek",
+        "contextLength": 163840,
+        "promptPerM": 0.32,
+        "completionPerM": 0.89,
+        "blendedPerM": 0.462,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "cohere/command-r7b-12-2024",
+        "name": "Cohere: Command R7B (12-2024)",
+        "provider": "cohere",
+        "contextLength": 128000,
+        "promptPerM": 0.038,
+        "completionPerM": 0.15,
+        "blendedPerM": 0.066,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "meta-llama/llama-3.3-70b-instruct",
+        "name": "Meta: Llama 3.3 70B Instruct",
+        "provider": "meta-llama",
+        "contextLength": 131072,
+        "promptPerM": 0.59,
+        "completionPerM": 0.79,
+        "blendedPerM": 0.64,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "amazon/nova-lite-v1",
+        "name": "Amazon: Nova Lite 1.0",
+        "provider": "amazon",
+        "contextLength": 300000,
+        "promptPerM": 0.06,
+        "completionPerM": 0.24,
+        "blendedPerM": 0.105,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "amazon/nova-micro-v1",
+        "name": "Amazon: Nova Micro 1.0",
+        "provider": "amazon",
+        "contextLength": 128000,
+        "promptPerM": 0.035,
+        "completionPerM": 0.14,
+        "blendedPerM": 0.061,
+        "isOpenWeight": false,
+        "modality": "text->text"
+      },
+      {
+        "id": "amazon/nova-pro-v1",
+        "name": "Amazon: Nova Pro 1.0",
+        "provider": "amazon",
+        "contextLength": 300000,
+        "promptPerM": 0.8,
+        "completionPerM": 3.2,
+        "blendedPerM": 1.4,
+        "isOpenWeight": false,
+        "modality": "text+image->text"
+      },
+      {
+        "id": "openai/gpt-4o-2024-11-20",
+        "name": "OpenAI: GPT-4o (2024-11-20)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "qwen/qwen-2.5-coder-32b-instruct",
+        "name": "Qwen2.5 Coder 32B Instruct",
+        "provider": "qwen",
+        "contextLength": 32768,
+        "promptPerM": 0.66,
+        "completionPerM": 1,
+        "blendedPerM": 0.745,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "thedrummer/unslopnemo-12b",
+        "name": "TheDrummer: UnslopNemo 12B",
+        "provider": "thedrummer",
+        "contextLength": 1024000,
+        "promptPerM": 0.4,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.4,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "meta-llama/llama-3.2-3b-instruct",
+        "name": "Meta: Llama 3.2 3B Instruct",
+        "provider": "meta-llama",
+        "contextLength": 131072,
+        "promptPerM": 0.05,
+        "completionPerM": 0.33,
+        "blendedPerM": 0.12,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "qwen/qwen-2.5-72b-instruct",
+        "name": "Qwen2.5 72B Instruct",
+        "provider": "qwen",
+        "contextLength": 32768,
+        "promptPerM": 0.36,
+        "completionPerM": 0.4,
+        "blendedPerM": 0.37,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "cohere/command-r-08-2024",
+        "name": "Cohere: Command R (08-2024)",
+        "provider": "cohere",
+        "contextLength": 128000,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "cohere/command-r-plus-08-2024",
+        "name": "Cohere: Command R+ (08-2024)",
+        "provider": "cohere",
+        "contextLength": 128000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "sao10k/l3-lunaris-8b",
+        "name": "Sao10K: Llama 3 8B Lunaris",
+        "provider": "sao10k",
+        "contextLength": 8192,
+        "promptPerM": 0.04,
+        "completionPerM": 0.05,
+        "blendedPerM": 0.042,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-4o-2024-08-06",
+        "name": "OpenAI: GPT-4o (2024-08-06)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "meta-llama/llama-3.1-70b-instruct",
+        "name": "Meta: Llama 3.1 70B Instruct",
+        "provider": "meta-llama",
+        "contextLength": 131072,
+        "promptPerM": 0.72,
+        "completionPerM": 0.72,
+        "blendedPerM": 0.72,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "meta-llama/llama-3.1-8b-instruct",
+        "name": "Meta: Llama 3.1 8B Instruct",
+        "provider": "meta-llama",
+        "contextLength": 131072,
+        "promptPerM": 0.05,
+        "completionPerM": 0.08,
+        "blendedPerM": 0.057,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "mistralai/mistral-nemo",
+        "name": "Mistral: Mistral Nemo",
+        "provider": "mistralai",
+        "contextLength": 131072,
+        "promptPerM": 0.029,
+        "completionPerM": 0.03,
+        "blendedPerM": 0.029,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-4o-mini",
+        "name": "OpenAI: GPT-4o-mini",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4o-mini-2024-07-18",
+        "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 0.15,
+        "completionPerM": 0.6,
+        "blendedPerM": 0.262,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4o-mini:batch",
+        "name": "OpenAI: GPT-4o-mini (batch)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 0.075,
+        "completionPerM": 0.3,
+        "blendedPerM": 0.131,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "google/gemma-2-27b-it",
+        "name": "Google: Gemma 2 27B",
+        "provider": "google",
+        "contextLength": 8192,
+        "promptPerM": 0.65,
+        "completionPerM": 0.65,
+        "blendedPerM": 0.65,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      },
+      {
+        "id": "openai/gpt-4o",
+        "name": "OpenAI: GPT-4o",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 2.5,
+        "completionPerM": 10,
+        "blendedPerM": 4.375,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4o-2024-05-13",
+        "name": "OpenAI: GPT-4o (2024-05-13)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 5,
+        "completionPerM": 15,
+        "blendedPerM": 7.5,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "openai/gpt-4o:batch",
+        "name": "OpenAI: GPT-4o (batch)",
+        "provider": "openai",
+        "contextLength": 128000,
+        "promptPerM": 1.25,
+        "completionPerM": 5,
+        "blendedPerM": 2.188,
+        "isOpenWeight": false,
+        "modality": "text+image+file->text"
+      },
+      {
+        "id": "gryphe/mythomax-l2-13b",
+        "name": "MythoMax 13B",
+        "provider": "gryphe",
+        "contextLength": 4096,
+        "promptPerM": 0.08,
+        "completionPerM": 0.11,
+        "blendedPerM": 0.088,
+        "isOpenWeight": true,
+        "modality": "text->text"
+      }
+    ],
+    "byProvider": [
+      {
+        "provider": "openai",
+        "count": 99
+      },
+      {
+        "provider": "google",
+        "count": 50
+      },
+      {
+        "provider": "qwen",
+        "count": 44
+      },
+      {
+        "provider": "anthropic",
+        "count": 34
+      },
+      {
+        "provider": "z-ai",
+        "count": 22
+      },
+      {
+        "provider": "mistralai",
+        "count": 19
+      },
+      {
+        "provider": "deepseek",
+        "count": 18
+      },
+      {
+        "provider": "meta",
+        "count": 10
+      },
+      {
+        "provider": "nvidia",
+        "count": 10
+      },
+      {
+        "provider": "x-ai",
+        "count": 9
+      },
+      {
+        "provider": "tencent",
+        "count": 7
+      },
+      {
+        "provider": "moonshotai",
+        "count": 7
+      }
+    ]
+  }
+}

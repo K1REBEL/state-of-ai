@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-12-08T15:05:21.900Z",
+  "domain": "state-of-ai.app",
+  "repository": "https://github.com/K1REBEL/state-of-ai",
+  "sourceCount": 12,
+  "kpis": {
+    "notableModels": {
+      "value": 1103,
+      "sublabel": "39.6% open-weight (recent)",
+      "period": "2026-11-10"
+    },
+    "genaiAdoption": {
+      "medianPct": 14.9,
+      "topCountry": {
+        "country": "United Arab Emirates",
+        "code": "ARE",
+        "date": "2026-03-31",
+        "share": 70.1,
+        "gdpPerCapita": 69702,
+        "region": "Asia"
+      },
+      "countryCount": 148,
+      "period": "2026-03-31"
+    },
+    "enterpriseAdoption": {
+      "sharePct": 88,
+      "period": "2025"
+    },
+    "privateInvestment": {
+      "worldBillions": 290.09,
+      "yoyPct": 121.7,
+      "period": "2025"
+    },
+    "dataCenterPower": {
+      "totalGW": 16.29,
+      "facilityCount": 81,
+      "totalCapexBillions": 616.9
+    },
+    "liveApiModels": {
+      "totalModels": 471,
+      "medianOutputPricePerM": 2.1,
+      "openWeightCount": 182
+    }
+  },
+  "sources": [
+    {
+      "id": "epoch-notable-models",
+      "name": "Epoch AI — Notable AI Models",
+      "publisher": "Epoch AI",
+      "url": "https://epoch.ai/data/ai-models",
+      "rawUrl": "https://epoch.ai/data/notable_ai_models.csv",
+      "license": "CC BY 4.0",
+      "records": 1103,
+      "latestPeriod": "2026-11-10",
+      "outputFile": "models.json"
+    },
+    {
+      "id": "owid-genai-adoption",
+      "name": "Global Generative AI Adoption (Working-Age Adults)",
+      "publisher": "Our World in Data / Microsoft AI Economy Institute",
+      "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+      "rawUrl": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai.csv",
+      "license": "CC BY 4.0",
+      "records": 148,
+      "latestPeriod": "2026-03-31",
+      "outputFile": "usage.json"
+    },
+    {
+      "id": "owid-enterprise-adoption",
+      "name": "Organizations Reporting Having Adopted AI",
+      "publisher": "Our World in Data / McKinsey via Stanford AI Index",
+      "url": "https://ourworldindata.org/grapher/share-companies-using-artificial-intelligence",
+      "rawUrl": "https://ourworldindata.org/grapher/share-companies-using-artificial-intelligence.csv",
+      "license": "CC BY 4.0",
+      "records": 30,
+      "latestPeriod": "2025",
+      "outputFile": "usage.json"
+    },
+    {
+      "id": "owid-robotaxis",
+      "name": "Monthly Distance Traveled by Robotaxi Passengers (California)",
+      "publisher": "Our World in Data / California Public Utilities Commission",
+      "url": "https://ourworldindata.org/grapher/passenger-kilometers-traveled-self-driving-taxis",
+      "rawUrl": "https://ourworldindata.org/grapher/passenger-kilometers-traveled-self-driving-taxis.csv",
+      "license": "CC BY 4.0",
+      "records": 55,
+      "latestPeriod": "2026-09",
+      "outputFile": "usage.json"
+    },
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter Public Model Pricing & Context Catalog",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/models",
+      "rawUrl": "https://openrouter.ai/api/v1/models",
+      "license": "Public API",
+      "records": 471,
+      "latestPeriod": "2026-12-08",
+      "outputFile": "usage.json"
+    },
+    {
+      "id": "epoch-data-centers",
+      "name": "Epoch AI — World’s Largest AI Data Centers",
+      "publisher": "Epoch AI",
+      "url": "https://epoch.ai/data/ai-data-centers",
+      "rawUrl": "https://epoch.ai/data/data_centers/data_centers.csv",
+      "license": "CC BY 4.0",
+      "records": 101,
+      "latestPeriod": "2026-12-08",
+      "outputFile": "infrastructure.json"
+    },
+    {
+      "id": "owid-us-dc-spend",
+      "name": "Monthly Spending on Data Center Construction (US)",
+      "publisher": "Our World in Data / US Census Bureau",
+      "url": "https://ourworldindata.org/grapher/monthly-spending-data-center-us",
+      "rawUrl": "https://ourworldindata.org/grapher/monthly-spending-data-center-us.csv",
+      "license": "CC BY 4.0",
+      "records": 152,
+      "latestPeriod": "2026-08",
+      "outputFile": "infrastructure.json"
+    },
+    {
+      "id": "owid-dc-electricity",
+      "name": "Share of Electricity Demand Used by Data Centers",
+      "publisher": "Our World in Data / IEA & Ember",
+      "url": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand",
+      "rawUrl": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand.csv",
+      "license": "CC BY 4.0",
+      "records": 40,
+      "latestPeriod": "2025",
+      "outputFile": "infrastructure.json"
+    },
+    {
+      "id": "owid-private-investment",
+      "name": "Private Investment in Artificial Intelligence by Region",
+      "publisher": "Our World in Data / Quid via Stanford AI Index",
+      "url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence",
+      "rawUrl": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence.csv",
+      "license": "CC BY 4.0",
+      "records": 52,
+      "latestPeriod": "2025",
+      "outputFile": "infrastructure.json"
+    },
+    {
+      "id": "owid-nvidia-revenue",
+      "name": "NVIDIA Quarterly Revenue by Market Segment",
+      "publisher": "Our World in Data / NVIDIA SEC Filings",
+      "url": "https://ourworldindata.org/grapher/nvidia-quarterly-revenue-segment",
+      "rawUrl": "https://ourworldindata.org/grapher/nvidia-quarterly-revenue-segment.csv",
+      "license": "CC BY 4.0",
+      "records": 153,
+      "latestPeriod": "2026-Q4",
+      "outputFile": "infrastructure.json"
+    },
+    {
+      "id": "owid-ai-publications",
+      "name": "Annual Scholarly Publications on Artificial Intelligence",
+      "publisher": "Our World in Data / Georgetown CSET",
+      "url": "https://ourworldindata.org/grapher/annual-scholarly-publications-on-artificial-intelligence",
+      "rawUrl": "https://ourworldindata.org/grapher/annual-scholarly-publications-on-artificial-intelligence.csv",
+      "license": "CC BY 4.0",
+      "records": 1613,
+      "latestPeriod": "2024",
+      "outputFile": "research.json"
+    },
+    {
+      "id": "huggingface-hub-top",
+      "name": "Hugging Face Hub — Top Downloaded Open Models (30-Day)",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/models?sort=downloads",
+      "rawUrl": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=100",
+      "license": "Public API",
+      "records": 100,
+      "latestPeriod": "2026-12-08",
+      "outputFile": "research.json"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "publications": {
+    "latestYear": 2024,
+    "latestWorldCount": 423018,
+    "byRegion": {
+      "China": [
+        {
+          "year": 2016,
+          "count": 21986
+        },
+        {
+          "year": 2017,
+          "count": 26614
+        },
+        {
+          "year": 2018,
+          "count": 35864
+        },
+        {
+          "year": 2019,
+          "count": 47618
+        },
+        {
+          "year": 2020,
+          "count": 55081
+        },
+        {
+          "year": 2021,
+          "count": 71746
+        },
+        {
+          "year": 2022,
+          "count": 82350
+        },
+        {
+          "year": 2023,
+          "count": 104198
+        },
+        {
+          "year": 2024,
+          "count": 116434
+        }
+      ],
+      "European Union": [
+        {
+          "year": 2016,
+          "count": 28360
+        },
+        {
+          "year": 2017,
+          "count": 29508
+        },
+        {
+          "year": 2018,
+          "count": 33971
+        },
+        {
+          "year": 2019,
+          "count": 39742
+        },
+        {
+          "year": 2020,
+          "count": 45352
+        },
+        {
+          "year": 2021,
+          "count": 51321
+        },
+        {
+          "year": 2022,
+          "count": 49523
+        },
+        {
+          "year": 2023,
+          "count": 56428
+        },
+        {
+          "year": 2024,
+          "count": 53351
+        }
+      ],
+      "India": [
+        {
+          "year": 2016,
+          "count": 10409
+        },
+        {
+          "year": 2017,
+          "count": 11672
+        },
+        {
+          "year": 2018,
+          "count": 14333
+        },
+        {
+          "year": 2019,
+          "count": 16386
+        },
+        {
+          "year": 2020,
+          "count": 21166
+        },
+        {
+          "year": 2021,
+          "count": 29472
+        },
+        {
+          "year": 2022,
+          "count": 31475
+        },
+        {
+          "year": 2023,
+          "count": 43924
+        },
+        {
+          "year": 2024,
+          "count": 52054
+        }
+      ],
+      "United Kingdom": [
+        {
+          "year": 2016,
+          "count": 6936
+        },
+        {
+          "year": 2017,
+          "count": 7657
+        },
+        {
+          "year": 2018,
+          "count": 9084
+        },
+        {
+          "year": 2019,
+          "count": 10899
+        },
+        {
+          "year": 2020,
+          "count": 13036
+        },
+        {
+          "year": 2021,
+          "count": 14541
+        },
+        {
+          "year": 2022,
+          "count": 13666
+        },
+        {
+          "year": 2023,
+          "count": 16604
+        },
+        {
+          "year": 2024,
+          "count": 15494
+        }
+      ],
+      "United States": [
+        {
+          "year": 2016,
+          "count": 22475
+        },
+        {
+          "year": 2017,
+          "count": 25546
+        },
+        {
+          "year": 2018,
+          "count": 32045
+        },
+        {
+          "year": 2019,
+          "count": 40074
+        },
+        {
+          "year": 2020,
+          "count": 47482
+        },
+        {
+          "year": 2021,
+          "count": 50813
+        },
+        {
+          "year": 2022,
+          "count": 43752
+        },
+        {
+          "year": 2023,
+          "count": 50621
+        },
+        {
+          "year": 2024,
+          "count": 50810
+        }
+      ],
+      "World": [
+        {
+          "year": 2016,
+          "count": 138511
+        },
+        {
+          "year": 2017,
+          "count": 154860
+        },
+        {
+          "year": 2018,
+          "count": 191092
+        },
+        {
+          "year": 2019,
+          "count": 235135
+        },
+        {
+          "year": 2020,
+          "count": 277943
+        },
+        {
+          "year": 2021,
+          "count": 330919
+        },
+        {
+          "year": 2022,
+          "count": 335747
+        },
+        {
+          "year": 2023,
+          "count": 407135
+        },
+        {
+          "year": 2024,
+          "count": 423018
+        }
+      ]
+    }
+  },
+  "huggingface": {
+    "top100MonthlyDownloads": 1285432621,
+    "topModels": [
+      {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "downloads": 151613019,
+        "likes": 5879,
+        "pipelineTag": "sentence-similarity",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      },
+      {
+        "id": "argmaxinc/whisperkit-coreml",
+        "downloads": 104473575,
+        "likes": 219,
+        "pipelineTag": "automatic-speech-recognition",
+        "libraryName": "whisperkit",
+        "url": "https://huggingface.co/argmaxinc/whisperkit-coreml"
+      },
+      {
+        "id": "autogluon/chronos-2",
+        "downloads": 103075739,
+        "likes": 42,
+        "pipelineTag": "time-series-forecasting",
+        "libraryName": "chronos-forecasting",
+        "url": "https://huggingface.co/autogluon/chronos-2"
+      },
+      {
+        "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "downloads": 50504474,
+        "likes": 330,
+        "pipelineTag": "text-ranking",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2"
+      },
+      {
+        "id": "BAAI/bge-small-en-v1.5",
+        "downloads": 40066706,
+        "likes": 579,
+        "pipelineTag": "feature-extraction",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/BAAI/bge-small-en-v1.5"
+      },
+      {
+        "id": "BAAI/bge-m3",
+        "downloads": 37661310,
+        "likes": 3670,
+        "pipelineTag": "sentence-similarity",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/BAAI/bge-m3"
+      },
+      {
+        "id": "Comfy-Org/MiniMax-H3",
+        "downloads": 33521291,
+        "likes": 2784,
+        "pipelineTag": "other",
+        "libraryName": "diffusion-single-file",
+        "url": "https://huggingface.co/Comfy-Org/MiniMax-H3"
+      },
+      {
+        "id": "openai-community/gpt2",
+        "downloads": 31503964,
+        "likes": 3790,
+        "pipelineTag": "text-generation",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/openai-community/gpt2"
+      },
+      {
+        "id": "google-bert/bert-base-uncased",
+        "downloads": 30780048,
+        "likes": 2840,
+        "pipelineTag": "fill-mask",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/google-bert/bert-base-uncased"
+      },
+      {
+        "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "downloads": 23412367,
+        "likes": 1401,
+        "pipelineTag": "sentence-similarity",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+      },
+      {
+        "id": "microsoft/Florence-2-base",
+        "downloads": 18326858,
+        "likes": 421,
+        "pipelineTag": "image-text-to-text",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/microsoft/Florence-2-base"
+      },
+      {
+        "id": "sentence-transformers/all-mpnet-base-v2",
+        "downloads": 17383049,
+        "likes": 1324,
+        "pipelineTag": "sentence-similarity",
+        "libraryName": "sentence-transformers",
+        "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2"
+      },
+      {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "downloads": 17122867,
+        "likes": 1067,
+        "pipelineTag": "text-generation",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+      },
+      {
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "downloads": 17046819,
+        "likes": 2579,
+        "pipelineTag": "image-text-to-text",
+        "libraryName": null,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      },
+      {
+        "id": "openai/clip-vit-base-patch32",
+        "downloads": 16032087,
+        "likes": 1056,
+        "pipelineTag": "zero-shot-image-classification",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32"
+      },
+      {
+        "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+        "downloads": 16015869,
+        "likes": 66,
+        "pipelineTag": "automatic-speech-recognition",
+        "libraryName": "transformers",
+        "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+      }
+    ],
+    "byTask": [
+      {
+        "task": "sentence-similarity",
+        "downloads": 284994610
+      },
+      {
+        "task": "automatic-speech-recognition",
+        "downloads": 164907184
+      },
+      {
+        "task": "text-generation",
+        "downloads": 131026979
+      },
+      {
+        "task": "time-series-forecasting",
+        "downloads": 119830548
+      },
+      {
+        "task": "image-text-to-text",
+        "downloads": 109619075
+      },
+      {
+        "task": "unspecified",
+        "downloads": 99072456
+      },
+      {
+        "task": "feature-extraction",
+        "downloads": 91159001
+      },
+      {
+        "task": "fill-mask",
+        "downloads": 58620679
+      },
+      {
+        "task": "text-ranking",
+        "downloads": 50504474
+      },
+      {
+        "task": "text-to-speech",
+        "downloads": 32735270
+      }
+    ]
+  }
+}

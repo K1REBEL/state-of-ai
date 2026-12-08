@@ -1,0 +1,1785 @@
+{
+  "dataCenters": {
+    "facilityCount": 101,
+    "activeWithPowerCount": 81,
+    "totalPowerGW": 16.29,
+    "totalH100Millions": 17.3,
+    "totalCapexBillions": 616.9,
+    "topFacilities": [
+      {
+        "name": "Colossus 2",
+        "owner": "SpaceXAI",
+        "country": "United States",
+        "powerMW": 1246,
+        "h100Eq": 1475493,
+        "capexB": 47.2
+      },
+      {
+        "name": "Anthropic-Amazon New Carlisle",
+        "owner": "Amazon",
+        "country": "United States",
+        "powerMW": 1037,
+        "h100Eq": 818428,
+        "capexB": 39.28
+      },
+      {
+        "name": "OpenAI Stargate Abilene",
+        "owner": "Oracle",
+        "country": "United States",
+        "powerMW": 824,
+        "h100Eq": 1018696,
+        "capexB": 31.21
+      },
+      {
+        "name": "Meta Prometheus",
+        "owner": "Meta",
+        "country": "United States",
+        "powerMW": 676,
+        "h100Eq": 770146,
+        "capexB": 25.61
+      },
+      {
+        "name": "Microsoft Fairwater Atlanta",
+        "owner": "Microsoft",
+        "country": "United States",
+        "powerMW": 636,
+        "h100Eq": 768769,
+        "capexB": 24.09
+      },
+      {
+        "name": "DayOne Nusajaya",
+        "owner": "Undisclosed",
+        "country": "Malaysia",
+        "powerMW": 473,
+        "h100Eq": 583837,
+        "capexB": 17.92
+      },
+      {
+        "name": "DayOne Kempas",
+        "owner": "Undisclosed",
+        "country": "Malaysia",
+        "powerMW": 422,
+        "h100Eq": 480639,
+        "capexB": 15.97
+      },
+      {
+        "name": "Microsoft Fairwater Wisconsin",
+        "owner": "Microsoft",
+        "country": "United States",
+        "powerMW": 369,
+        "h100Eq": 445680,
+        "capexB": 13.98
+      },
+      {
+        "name": "Google Pryor (North)",
+        "owner": "Google",
+        "country": "United States",
+        "powerMW": 368,
+        "h100Eq": 636685,
+        "capexB": 13.94
+      },
+      {
+        "name": "Colossus 1",
+        "owner": "SpaceXAI",
+        "country": "United States",
+        "powerMW": 340,
+        "h100Eq": 275796,
+        "capexB": 12.88
+      },
+      {
+        "name": "Google New Albany",
+        "owner": "Google",
+        "country": "United States",
+        "powerMW": 333,
+        "h100Eq": 323901,
+        "capexB": 12.61
+      },
+      {
+        "name": "Google Columbus",
+        "owner": "Google",
+        "country": "United States",
+        "powerMW": 303,
+        "h100Eq": 331986,
+        "capexB": 11.48
+      },
+      {
+        "name": "Amazon Madison Mega Site",
+        "owner": "Amazon",
+        "country": "United States",
+        "powerMW": 284,
+        "h100Eq": 214348,
+        "capexB": 10.76
+      },
+      {
+        "name": "CoreWeave Denton TX",
+        "owner": "CoreWeave",
+        "country": "United States",
+        "powerMW": 262,
+        "h100Eq": 252653,
+        "capexB": 9.93
+      },
+      {
+        "name": "Bridge Data Centres MY06",
+        "owner": "ByteDance",
+        "country": "Malaysia",
+        "powerMW": 243,
+        "h100Eq": 221052,
+        "capexB": 9.21
+      },
+      {
+        "name": "QTS Richmond 1",
+        "owner": "Undisclosed",
+        "country": "United States",
+        "powerMW": 238,
+        "h100Eq": 242547,
+        "capexB": 9.02
+      }
+    ]
+  },
+  "usConstruction": {
+    "latestMonth": "2026-08",
+    "latestUsdMillions": 5371.3,
+    "series": [
+      {
+        "month": "2014-01",
+        "usdMillions": 157.9
+      },
+      {
+        "month": "2014-02",
+        "usdMillions": 166.8
+      },
+      {
+        "month": "2014-03",
+        "usdMillions": 170.3
+      },
+      {
+        "month": "2014-04",
+        "usdMillions": 185.2
+      },
+      {
+        "month": "2014-05",
+        "usdMillions": 195.2
+      },
+      {
+        "month": "2014-06",
+        "usdMillions": 191.2
+      },
+      {
+        "month": "2014-07",
+        "usdMillions": 194.1
+      },
+      {
+        "month": "2014-08",
+        "usdMillions": 214.2
+      },
+      {
+        "month": "2014-09",
+        "usdMillions": 215.6
+      },
+      {
+        "month": "2014-10",
+        "usdMillions": 203.2
+      },
+      {
+        "month": "2014-11",
+        "usdMillions": 208.2
+      },
+      {
+        "month": "2014-12",
+        "usdMillions": 168.1
+      },
+      {
+        "month": "2015-01",
+        "usdMillions": 182.2
+      },
+      {
+        "month": "2015-02",
+        "usdMillions": 182.2
+      },
+      {
+        "month": "2015-03",
+        "usdMillions": 212.1
+      },
+      {
+        "month": "2015-04",
+        "usdMillions": 236.1
+      },
+      {
+        "month": "2015-05",
+        "usdMillions": 352.9
+      },
+      {
+        "month": "2015-06",
+        "usdMillions": 424.7
+      },
+      {
+        "month": "2015-07",
+        "usdMillions": 285.8
+      },
+      {
+        "month": "2015-08",
+        "usdMillions": 304.4
+      },
+      {
+        "month": "2015-09",
+        "usdMillions": 308.3
+      },
+      {
+        "month": "2015-10",
+        "usdMillions": 298.5
+      },
+      {
+        "month": "2015-11",
+        "usdMillions": 309.5
+      },
+      {
+        "month": "2015-12",
+        "usdMillions": 305.7
+      },
+      {
+        "month": "2016-01",
+        "usdMillions": 296.7
+      },
+      {
+        "month": "2016-02",
+        "usdMillions": 354.6
+      },
+      {
+        "month": "2016-03",
+        "usdMillions": 404.2
+      },
+      {
+        "month": "2016-04",
+        "usdMillions": 443.1
+      },
+      {
+        "month": "2016-05",
+        "usdMillions": 430.7
+      },
+      {
+        "month": "2016-06",
+        "usdMillions": 483.4
+      },
+      {
+        "month": "2016-07",
+        "usdMillions": 452.2
+      },
+      {
+        "month": "2016-08",
+        "usdMillions": 489
+      },
+      {
+        "month": "2016-09",
+        "usdMillions": 459.3
+      },
+      {
+        "month": "2016-10",
+        "usdMillions": 396.4
+      },
+      {
+        "month": "2016-11",
+        "usdMillions": 408.6
+      },
+      {
+        "month": "2016-12",
+        "usdMillions": 435.4
+      },
+      {
+        "month": "2017-01",
+        "usdMillions": 368.1
+      },
+      {
+        "month": "2017-02",
+        "usdMillions": 391.2
+      },
+      {
+        "month": "2017-03",
+        "usdMillions": 383.5
+      },
+      {
+        "month": "2017-04",
+        "usdMillions": 426.3
+      },
+      {
+        "month": "2017-05",
+        "usdMillions": 531
+      },
+      {
+        "month": "2017-06",
+        "usdMillions": 492.9
+      },
+      {
+        "month": "2017-07",
+        "usdMillions": 483.7
+      },
+      {
+        "month": "2017-08",
+        "usdMillions": 457.9
+      },
+      {
+        "month": "2017-09",
+        "usdMillions": 491.9
+      },
+      {
+        "month": "2017-10",
+        "usdMillions": 478.9
+      },
+      {
+        "month": "2017-11",
+        "usdMillions": 519.4
+      },
+      {
+        "month": "2017-12",
+        "usdMillions": 541.8
+      },
+      {
+        "month": "2018-01",
+        "usdMillions": 538.6
+      },
+      {
+        "month": "2018-02",
+        "usdMillions": 554.7
+      },
+      {
+        "month": "2018-03",
+        "usdMillions": 600.2
+      },
+      {
+        "month": "2018-04",
+        "usdMillions": 624.9
+      },
+      {
+        "month": "2018-05",
+        "usdMillions": 716.2
+      },
+      {
+        "month": "2018-06",
+        "usdMillions": 736.8
+      },
+      {
+        "month": "2018-07",
+        "usdMillions": 750.5
+      },
+      {
+        "month": "2018-08",
+        "usdMillions": 692.7
+      },
+      {
+        "month": "2018-09",
+        "usdMillions": 633.5
+      },
+      {
+        "month": "2018-10",
+        "usdMillions": 729.8
+      },
+      {
+        "month": "2018-11",
+        "usdMillions": 642.3
+      },
+      {
+        "month": "2018-12",
+        "usdMillions": 724.6
+      },
+      {
+        "month": "2019-01",
+        "usdMillions": 701.9
+      },
+      {
+        "month": "2019-02",
+        "usdMillions": 683.4
+      },
+      {
+        "month": "2019-03",
+        "usdMillions": 682.1
+      },
+      {
+        "month": "2019-04",
+        "usdMillions": 703.3
+      },
+      {
+        "month": "2019-05",
+        "usdMillions": 838
+      },
+      {
+        "month": "2019-06",
+        "usdMillions": 863.3
+      },
+      {
+        "month": "2019-07",
+        "usdMillions": 834.7
+      },
+      {
+        "month": "2019-08",
+        "usdMillions": 823.9
+      },
+      {
+        "month": "2019-09",
+        "usdMillions": 766
+      },
+      {
+        "month": "2019-10",
+        "usdMillions": 811.8
+      },
+      {
+        "month": "2019-11",
+        "usdMillions": 829.6
+      },
+      {
+        "month": "2019-12",
+        "usdMillions": 684.8
+      },
+      {
+        "month": "2020-01",
+        "usdMillions": 797.1
+      },
+      {
+        "month": "2020-02",
+        "usdMillions": 792.3
+      },
+      {
+        "month": "2020-03",
+        "usdMillions": 809.4
+      },
+      {
+        "month": "2020-04",
+        "usdMillions": 780.1
+      },
+      {
+        "month": "2020-05",
+        "usdMillions": 805.9
+      },
+      {
+        "month": "2020-06",
+        "usdMillions": 839.7
+      },
+      {
+        "month": "2020-07",
+        "usdMillions": 811
+      },
+      {
+        "month": "2020-08",
+        "usdMillions": 840.9
+      },
+      {
+        "month": "2020-09",
+        "usdMillions": 938.5
+      },
+      {
+        "month": "2020-10",
+        "usdMillions": 824.5
+      },
+      {
+        "month": "2020-11",
+        "usdMillions": 789.6
+      },
+      {
+        "month": "2020-12",
+        "usdMillions": 789.5
+      },
+      {
+        "month": "2021-01",
+        "usdMillions": 782.7
+      },
+      {
+        "month": "2021-02",
+        "usdMillions": 736.7
+      },
+      {
+        "month": "2021-03",
+        "usdMillions": 875
+      },
+      {
+        "month": "2021-04",
+        "usdMillions": 814.1
+      },
+      {
+        "month": "2021-05",
+        "usdMillions": 831.3
+      },
+      {
+        "month": "2021-06",
+        "usdMillions": 833.4
+      },
+      {
+        "month": "2021-07",
+        "usdMillions": 858
+      },
+      {
+        "month": "2021-08",
+        "usdMillions": 928.4
+      },
+      {
+        "month": "2021-09",
+        "usdMillions": 951.5
+      },
+      {
+        "month": "2021-10",
+        "usdMillions": 739.4
+      },
+      {
+        "month": "2021-11",
+        "usdMillions": 774.4
+      },
+      {
+        "month": "2021-12",
+        "usdMillions": 833.7
+      },
+      {
+        "month": "2022-01",
+        "usdMillions": 758.5
+      },
+      {
+        "month": "2022-02",
+        "usdMillions": 697.8
+      },
+      {
+        "month": "2022-03",
+        "usdMillions": 783.4
+      },
+      {
+        "month": "2022-04",
+        "usdMillions": 835.4
+      },
+      {
+        "month": "2022-05",
+        "usdMillions": 843.7
+      },
+      {
+        "month": "2022-06",
+        "usdMillions": 852.3
+      },
+      {
+        "month": "2022-07",
+        "usdMillions": 856.8
+      },
+      {
+        "month": "2022-08",
+        "usdMillions": 897.3
+      },
+      {
+        "month": "2022-09",
+        "usdMillions": 981.5
+      },
+      {
+        "month": "2022-10",
+        "usdMillions": 809.4
+      },
+      {
+        "month": "2022-11",
+        "usdMillions": 841.4
+      },
+      {
+        "month": "2022-12",
+        "usdMillions": 867.6
+      },
+      {
+        "month": "2023-01",
+        "usdMillions": 931.7
+      },
+      {
+        "month": "2023-02",
+        "usdMillions": 1028.2
+      },
+      {
+        "month": "2023-03",
+        "usdMillions": 1091.5
+      },
+      {
+        "month": "2023-04",
+        "usdMillions": 1133.9
+      },
+      {
+        "month": "2023-05",
+        "usdMillions": 1156.9
+      },
+      {
+        "month": "2023-06",
+        "usdMillions": 1193.9
+      },
+      {
+        "month": "2023-07",
+        "usdMillions": 1287.5
+      },
+      {
+        "month": "2023-08",
+        "usdMillions": 1372.2
+      },
+      {
+        "month": "2023-09",
+        "usdMillions": 1404.5
+      },
+      {
+        "month": "2023-10",
+        "usdMillions": 1508.3
+      },
+      {
+        "month": "2023-11",
+        "usdMillions": 1464.2
+      },
+      {
+        "month": "2023-12",
+        "usdMillions": 1485.6
+      },
+      {
+        "month": "2024-01",
+        "usdMillions": 1587.5
+      },
+      {
+        "month": "2024-02",
+        "usdMillions": 1641.2
+      },
+      {
+        "month": "2024-03",
+        "usdMillions": 1849.7
+      },
+      {
+        "month": "2024-04",
+        "usdMillions": 1781.5
+      },
+      {
+        "month": "2024-05",
+        "usdMillions": 2064.8
+      },
+      {
+        "month": "2024-06",
+        "usdMillions": 2266
+      },
+      {
+        "month": "2024-07",
+        "usdMillions": 2351.4
+      },
+      {
+        "month": "2024-08",
+        "usdMillions": 2436.3
+      },
+      {
+        "month": "2024-09",
+        "usdMillions": 2474.8
+      },
+      {
+        "month": "2024-10",
+        "usdMillions": 2548.8
+      },
+      {
+        "month": "2024-11",
+        "usdMillions": 2521.1
+      },
+      {
+        "month": "2024-12",
+        "usdMillions": 2735
+      },
+      {
+        "month": "2025-01",
+        "usdMillions": 2708.5
+      },
+      {
+        "month": "2025-02",
+        "usdMillions": 2677
+      },
+      {
+        "month": "2025-03",
+        "usdMillions": 2846.9
+      },
+      {
+        "month": "2025-04",
+        "usdMillions": 3338.2
+      },
+      {
+        "month": "2025-05",
+        "usdMillions": 3098
+      },
+      {
+        "month": "2025-06",
+        "usdMillions": 3019.4
+      },
+      {
+        "month": "2025-07",
+        "usdMillions": 3082.5
+      },
+      {
+        "month": "2025-08",
+        "usdMillions": 3229
+      },
+      {
+        "month": "2025-09",
+        "usdMillions": 3318.6
+      },
+      {
+        "month": "2025-10",
+        "usdMillions": 3369.9
+      },
+      {
+        "month": "2025-11",
+        "usdMillions": 3189.3
+      },
+      {
+        "month": "2025-12",
+        "usdMillions": 3306
+      },
+      {
+        "month": "2026-01",
+        "usdMillions": 3269.1
+      },
+      {
+        "month": "2026-02",
+        "usdMillions": 3266.5
+      },
+      {
+        "month": "2026-03",
+        "usdMillions": 3495.3
+      },
+      {
+        "month": "2026-04",
+        "usdMillions": 3797.3
+      },
+      {
+        "month": "2026-05",
+        "usdMillions": 4104.6
+      },
+      {
+        "month": "2026-06",
+        "usdMillions": 4552.2
+      },
+      {
+        "month": "2026-07",
+        "usdMillions": 4915.4
+      },
+      {
+        "month": "2026-08",
+        "usdMillions": 5371.3
+      }
+    ]
+  },
+  "electricityShare": {
+    "latestYear": 2025,
+    "byRegion": {
+      "Africa (IEA)": [
+        {
+          "year": 2020,
+          "share": 0.13
+        },
+        {
+          "year": 2023,
+          "share": 0.14
+        },
+        {
+          "year": 2024,
+          "share": 0.14
+        },
+        {
+          "year": 2025,
+          "share": 0.25
+        }
+      ],
+      "Asia Pacific (IEA)": [
+        {
+          "year": 2020,
+          "share": 0.72
+        },
+        {
+          "year": 2023,
+          "share": 0.84
+        },
+        {
+          "year": 2024,
+          "share": 0.93
+        },
+        {
+          "year": 2025,
+          "share": 1.07
+        }
+      ],
+      "Central and South America (IEA)": [
+        {
+          "year": 2020,
+          "share": 0.12
+        },
+        {
+          "year": 2023,
+          "share": 0.09
+        },
+        {
+          "year": 2024,
+          "share": 0.1
+        },
+        {
+          "year": 2025,
+          "share": 0.12
+        }
+      ],
+      "China": [
+        {
+          "year": 2020,
+          "share": 0.8
+        },
+        {
+          "year": 2023,
+          "share": 0.89
+        },
+        {
+          "year": 2024,
+          "share": 1.01
+        },
+        {
+          "year": 2025,
+          "share": 1.11
+        }
+      ],
+      "Europe (IEA)": [
+        {
+          "year": 2020,
+          "share": 1.44
+        },
+        {
+          "year": 2023,
+          "share": 1.75
+        },
+        {
+          "year": 2024,
+          "share": 1.77
+        },
+        {
+          "year": 2025,
+          "share": 1.87
+        }
+      ],
+      "Middle East (IEA)": [
+        {
+          "year": 2020,
+          "share": 0.09
+        },
+        {
+          "year": 2023,
+          "share": 0.09
+        },
+        {
+          "year": 2024,
+          "share": 0.1
+        },
+        {
+          "year": 2025,
+          "share": 0.28
+        }
+      ],
+      "North America (IEA)": [
+        {
+          "year": 2020,
+          "share": 2.23
+        },
+        {
+          "year": 2023,
+          "share": 3.02
+        },
+        {
+          "year": 2024,
+          "share": 3.47
+        },
+        {
+          "year": 2025,
+          "share": 4.13
+        }
+      ],
+      "United States": [
+        {
+          "year": 2020,
+          "share": 2.64
+        },
+        {
+          "year": 2023,
+          "share": 3.6
+        },
+        {
+          "year": 2024,
+          "share": 4.15
+        },
+        {
+          "year": 2025,
+          "share": 4.94
+        }
+      ],
+      "World": [
+        {
+          "year": 2020,
+          "share": 1.01
+        },
+        {
+          "year": 2023,
+          "share": 1.21
+        },
+        {
+          "year": 2024,
+          "share": 1.34
+        },
+        {
+          "year": 2025,
+          "share": 1.53
+        }
+      ],
+      "World excl. United States and China": [
+        {
+          "year": 2020,
+          "share": 0.67
+        },
+        {
+          "year": 2023,
+          "share": 0.76
+        },
+        {
+          "year": 2024,
+          "share": 0.8
+        },
+        {
+          "year": 2025,
+          "share": 0.86
+        }
+      ]
+    }
+  },
+  "privateInvestment": {
+    "latestYear": 2025,
+    "latestWorldBillions": 290.09,
+    "worldYoYPct": 121.7,
+    "byRegion": {
+      "China": [
+        {
+          "year": 2013,
+          "usdBillions": 0.72
+        },
+        {
+          "year": 2014,
+          "usdBillions": 0.77
+        },
+        {
+          "year": 2015,
+          "usdBillions": 2.39
+        },
+        {
+          "year": 2016,
+          "usdBillions": 5.1
+        },
+        {
+          "year": 2017,
+          "usdBillions": 7.31
+        },
+        {
+          "year": 2018,
+          "usdBillions": 15.07
+        },
+        {
+          "year": 2019,
+          "usdBillions": 14.9
+        },
+        {
+          "year": 2020,
+          "usdBillions": 17.87
+        },
+        {
+          "year": 2021,
+          "usdBillions": 25.89
+        },
+        {
+          "year": 2022,
+          "usdBillions": 13.95
+        },
+        {
+          "year": 2023,
+          "usdBillions": 8.42
+        },
+        {
+          "year": 2024,
+          "usdBillions": 8.11
+        },
+        {
+          "year": 2025,
+          "usdBillions": 10.45
+        }
+      ],
+      "Europe": [
+        {
+          "year": 2013,
+          "usdBillions": 0.76
+        },
+        {
+          "year": 2014,
+          "usdBillions": 1.49
+        },
+        {
+          "year": 2015,
+          "usdBillions": 0.98
+        },
+        {
+          "year": 2016,
+          "usdBillions": 1.39
+        },
+        {
+          "year": 2017,
+          "usdBillions": 2.86
+        },
+        {
+          "year": 2018,
+          "usdBillions": 3.24
+        },
+        {
+          "year": 2019,
+          "usdBillions": 6.71
+        },
+        {
+          "year": 2020,
+          "usdBillions": 6.49
+        },
+        {
+          "year": 2021,
+          "usdBillions": 14.65
+        },
+        {
+          "year": 2022,
+          "usdBillions": 13.69
+        },
+        {
+          "year": 2023,
+          "usdBillions": 10.8
+        },
+        {
+          "year": 2024,
+          "usdBillions": 16.87
+        },
+        {
+          "year": 2025,
+          "usdBillions": 17.61
+        }
+      ],
+      "United States": [
+        {
+          "year": 2013,
+          "usdBillions": 4.21
+        },
+        {
+          "year": 2014,
+          "usdBillions": 7.96
+        },
+        {
+          "year": 2015,
+          "usdBillions": 10.63
+        },
+        {
+          "year": 2016,
+          "usdBillions": 11.46
+        },
+        {
+          "year": 2017,
+          "usdBillions": 15.55
+        },
+        {
+          "year": 2018,
+          "usdBillions": 22.72
+        },
+        {
+          "year": 2019,
+          "usdBillions": 33.99
+        },
+        {
+          "year": 2020,
+          "usdBillions": 46.29
+        },
+        {
+          "year": 2021,
+          "usdBillions": 86.86
+        },
+        {
+          "year": 2022,
+          "usdBillions": 56.65
+        },
+        {
+          "year": 2023,
+          "usdBillions": 64.35
+        },
+        {
+          "year": 2024,
+          "usdBillions": 94.63
+        },
+        {
+          "year": 2025,
+          "usdBillions": 240.61
+        }
+      ],
+      "World": [
+        {
+          "year": 2013,
+          "usdBillions": 6.01
+        },
+        {
+          "year": 2014,
+          "usdBillions": 10.94
+        },
+        {
+          "year": 2015,
+          "usdBillions": 15.26
+        },
+        {
+          "year": 2016,
+          "usdBillions": 19.34
+        },
+        {
+          "year": 2017,
+          "usdBillions": 28.43
+        },
+        {
+          "year": 2018,
+          "usdBillions": 46.51
+        },
+        {
+          "year": 2019,
+          "usdBillions": 61.66
+        },
+        {
+          "year": 2020,
+          "usdBillions": 77.25
+        },
+        {
+          "year": 2021,
+          "usdBillions": 145.4
+        },
+        {
+          "year": 2022,
+          "usdBillions": 104.64
+        },
+        {
+          "year": 2023,
+          "usdBillions": 92.79
+        },
+        {
+          "year": 2024,
+          "usdBillions": 130.85
+        },
+        {
+          "year": 2025,
+          "usdBillions": 290.09
+        }
+      ]
+    }
+  },
+  "nvidiaRevenue": {
+    "latestQuarter": "2026-Q4",
+    "latestDataCenterBillions": 107.61,
+    "bySegment": {
+      "Data centers and AI": [
+        {
+          "quarter": "2014-Q2",
+          "usdBillions": 0.06
+        },
+        {
+          "quarter": "2014-Q3",
+          "usdBillions": 0.08
+        },
+        {
+          "quarter": "2014-Q4",
+          "usdBillions": 0.09
+        },
+        {
+          "quarter": "2015-Q1",
+          "usdBillions": 0.09
+        },
+        {
+          "quarter": "2015-Q2",
+          "usdBillions": 0.09
+        },
+        {
+          "quarter": "2015-Q3",
+          "usdBillions": 0.07
+        },
+        {
+          "quarter": "2015-Q4",
+          "usdBillions": 0.08
+        },
+        {
+          "quarter": "2016-Q1",
+          "usdBillions": 0.1
+        },
+        {
+          "quarter": "2016-Q2",
+          "usdBillions": 0.14
+        },
+        {
+          "quarter": "2016-Q3",
+          "usdBillions": 0.15
+        },
+        {
+          "quarter": "2016-Q4",
+          "usdBillions": 0.24
+        },
+        {
+          "quarter": "2017-Q1",
+          "usdBillions": 0.3
+        },
+        {
+          "quarter": "2017-Q2",
+          "usdBillions": 0.41
+        },
+        {
+          "quarter": "2017-Q3",
+          "usdBillions": 0.42
+        },
+        {
+          "quarter": "2017-Q4",
+          "usdBillions": 0.5
+        },
+        {
+          "quarter": "2018-Q1",
+          "usdBillions": 0.61
+        },
+        {
+          "quarter": "2018-Q2",
+          "usdBillions": 0.7
+        },
+        {
+          "quarter": "2018-Q3",
+          "usdBillions": 0.76
+        },
+        {
+          "quarter": "2018-Q4",
+          "usdBillions": 0.79
+        },
+        {
+          "quarter": "2019-Q1",
+          "usdBillions": 0.68
+        },
+        {
+          "quarter": "2019-Q2",
+          "usdBillions": 0.63
+        },
+        {
+          "quarter": "2019-Q3",
+          "usdBillions": 0.66
+        },
+        {
+          "quarter": "2019-Q4",
+          "usdBillions": 0.73
+        },
+        {
+          "quarter": "2020-Q1",
+          "usdBillions": 0.97
+        },
+        {
+          "quarter": "2020-Q2",
+          "usdBillions": 1.14
+        },
+        {
+          "quarter": "2020-Q3",
+          "usdBillions": 1.75
+        },
+        {
+          "quarter": "2020-Q4",
+          "usdBillions": 1.9
+        },
+        {
+          "quarter": "2021-Q1",
+          "usdBillions": 1.9
+        },
+        {
+          "quarter": "2021-Q2",
+          "usdBillions": 2.05
+        },
+        {
+          "quarter": "2021-Q3",
+          "usdBillions": 2.37
+        },
+        {
+          "quarter": "2021-Q4",
+          "usdBillions": 2.94
+        },
+        {
+          "quarter": "2022-Q1",
+          "usdBillions": 3.26
+        },
+        {
+          "quarter": "2022-Q2",
+          "usdBillions": 3.75
+        },
+        {
+          "quarter": "2022-Q3",
+          "usdBillions": 3.81
+        },
+        {
+          "quarter": "2022-Q4",
+          "usdBillions": 3.83
+        },
+        {
+          "quarter": "2023-Q1",
+          "usdBillions": 3.62
+        },
+        {
+          "quarter": "2023-Q2",
+          "usdBillions": 4.28
+        },
+        {
+          "quarter": "2023-Q3",
+          "usdBillions": 10.32
+        },
+        {
+          "quarter": "2023-Q4",
+          "usdBillions": 14.51
+        },
+        {
+          "quarter": "2024-Q1",
+          "usdBillions": 18.4
+        },
+        {
+          "quarter": "2024-Q2",
+          "usdBillions": 22.56
+        },
+        {
+          "quarter": "2024-Q3",
+          "usdBillions": 26.27
+        },
+        {
+          "quarter": "2024-Q4",
+          "usdBillions": 30.77
+        },
+        {
+          "quarter": "2025-Q1",
+          "usdBillions": 35.58
+        },
+        {
+          "quarter": "2025-Q2",
+          "usdBillions": 39.11
+        },
+        {
+          "quarter": "2025-Q3",
+          "usdBillions": 41.1
+        },
+        {
+          "quarter": "2025-Q4",
+          "usdBillions": 51.22
+        },
+        {
+          "quarter": "2026-Q1",
+          "usdBillions": 62.31
+        },
+        {
+          "quarter": "2026-Q2",
+          "usdBillions": 75.25
+        },
+        {
+          "quarter": "2026-Q3",
+          "usdBillions": 89.02
+        },
+        {
+          "quarter": "2026-Q4",
+          "usdBillions": 107.61
+        }
+      ],
+      "Gaming, devices, automotive": [
+        {
+          "quarter": "2014-Q2",
+          "usdBillions": 1.05
+        },
+        {
+          "quarter": "2014-Q3",
+          "usdBillions": 1.02
+        },
+        {
+          "quarter": "2014-Q4",
+          "usdBillions": 1.14
+        },
+        {
+          "quarter": "2015-Q1",
+          "usdBillions": 1.16
+        },
+        {
+          "quarter": "2015-Q2",
+          "usdBillions": 1.06
+        },
+        {
+          "quarter": "2015-Q3",
+          "usdBillions": 1.08
+        },
+        {
+          "quarter": "2015-Q4",
+          "usdBillions": 1.22
+        },
+        {
+          "quarter": "2016-Q1",
+          "usdBillions": 1.3
+        },
+        {
+          "quarter": "2016-Q2",
+          "usdBillions": 1.16
+        },
+        {
+          "quarter": "2016-Q3",
+          "usdBillions": 1.28
+        },
+        {
+          "quarter": "2016-Q4",
+          "usdBillions": 1.76
+        },
+        {
+          "quarter": "2017-Q1",
+          "usdBillions": 1.88
+        },
+        {
+          "quarter": "2017-Q2",
+          "usdBillions": 1.53
+        },
+        {
+          "quarter": "2017-Q3",
+          "usdBillions": 1.81
+        },
+        {
+          "quarter": "2017-Q4",
+          "usdBillions": 2.13
+        },
+        {
+          "quarter": "2018-Q1",
+          "usdBillions": 2.31
+        },
+        {
+          "quarter": "2018-Q2",
+          "usdBillions": 2.51
+        },
+        {
+          "quarter": "2018-Q3",
+          "usdBillions": 2.36
+        },
+        {
+          "quarter": "2018-Q4",
+          "usdBillions": 2.39
+        },
+        {
+          "quarter": "2019-Q1",
+          "usdBillions": 1.53
+        },
+        {
+          "quarter": "2019-Q2",
+          "usdBillions": 1.59
+        },
+        {
+          "quarter": "2019-Q3",
+          "usdBillions": 1.92
+        },
+        {
+          "quarter": "2019-Q4",
+          "usdBillions": 2.29
+        },
+        {
+          "quarter": "2020-Q1",
+          "usdBillions": 2.14
+        },
+        {
+          "quarter": "2020-Q2",
+          "usdBillions": 1.94
+        },
+        {
+          "quarter": "2020-Q3",
+          "usdBillions": 2.11
+        },
+        {
+          "quarter": "2020-Q4",
+          "usdBillions": 2.83
+        },
+        {
+          "quarter": "2021-Q1",
+          "usdBillions": 3.1
+        },
+        {
+          "quarter": "2021-Q2",
+          "usdBillions": 3.61
+        },
+        {
+          "quarter": "2021-Q3",
+          "usdBillions": 4.14
+        },
+        {
+          "quarter": "2021-Q4",
+          "usdBillions": 4.17
+        },
+        {
+          "quarter": "2022-Q1",
+          "usdBillions": 4.38
+        },
+        {
+          "quarter": "2022-Q2",
+          "usdBillions": 4.54
+        },
+        {
+          "quarter": "2022-Q3",
+          "usdBillions": 2.9
+        },
+        {
+          "quarter": "2022-Q4",
+          "usdBillions": 2.1
+        },
+        {
+          "quarter": "2023-Q1",
+          "usdBillions": 2.44
+        },
+        {
+          "quarter": "2023-Q2",
+          "usdBillions": 2.91
+        },
+        {
+          "quarter": "2023-Q3",
+          "usdBillions": 3.18
+        },
+        {
+          "quarter": "2023-Q4",
+          "usdBillions": 3.61
+        },
+        {
+          "quarter": "2024-Q1",
+          "usdBillions": 3.7
+        },
+        {
+          "quarter": "2024-Q2",
+          "usdBillions": 3.48
+        },
+        {
+          "quarter": "2024-Q3",
+          "usdBillions": 3.77
+        },
+        {
+          "quarter": "2024-Q4",
+          "usdBillions": 4.31
+        },
+        {
+          "quarter": "2025-Q1",
+          "usdBillions": 3.75
+        },
+        {
+          "quarter": "2025-Q2",
+          "usdBillions": 4.95
+        },
+        {
+          "quarter": "2025-Q3",
+          "usdBillions": 5.65
+        },
+        {
+          "quarter": "2025-Q4",
+          "usdBillions": 5.79
+        },
+        {
+          "quarter": "2026-Q1",
+          "usdBillions": 5.81
+        },
+        {
+          "quarter": "2026-Q2",
+          "usdBillions": 6.37
+        },
+        {
+          "quarter": "2026-Q3",
+          "usdBillions": 7.2
+        },
+        {
+          "quarter": "2026-Q4",
+          "usdBillions": 8.23
+        }
+      ],
+      "Total": [
+        {
+          "quarter": "2014-Q2",
+          "usdBillions": 1.1
+        },
+        {
+          "quarter": "2014-Q3",
+          "usdBillions": 1.1
+        },
+        {
+          "quarter": "2014-Q4",
+          "usdBillions": 1.23
+        },
+        {
+          "quarter": "2015-Q1",
+          "usdBillions": 1.25
+        },
+        {
+          "quarter": "2015-Q2",
+          "usdBillions": 1.15
+        },
+        {
+          "quarter": "2015-Q3",
+          "usdBillions": 1.15
+        },
+        {
+          "quarter": "2015-Q4",
+          "usdBillions": 1.31
+        },
+        {
+          "quarter": "2016-Q1",
+          "usdBillions": 1.4
+        },
+        {
+          "quarter": "2016-Q2",
+          "usdBillions": 1.31
+        },
+        {
+          "quarter": "2016-Q3",
+          "usdBillions": 1.43
+        },
+        {
+          "quarter": "2016-Q4",
+          "usdBillions": 2
+        },
+        {
+          "quarter": "2017-Q1",
+          "usdBillions": 2.17
+        },
+        {
+          "quarter": "2017-Q2",
+          "usdBillions": 1.94
+        },
+        {
+          "quarter": "2017-Q3",
+          "usdBillions": 2.23
+        },
+        {
+          "quarter": "2017-Q4",
+          "usdBillions": 2.64
+        },
+        {
+          "quarter": "2018-Q1",
+          "usdBillions": 2.91
+        },
+        {
+          "quarter": "2018-Q2",
+          "usdBillions": 3.21
+        },
+        {
+          "quarter": "2018-Q3",
+          "usdBillions": 3.12
+        },
+        {
+          "quarter": "2018-Q4",
+          "usdBillions": 3.18
+        },
+        {
+          "quarter": "2019-Q1",
+          "usdBillions": 2.21
+        },
+        {
+          "quarter": "2019-Q2",
+          "usdBillions": 2.22
+        },
+        {
+          "quarter": "2019-Q3",
+          "usdBillions": 2.58
+        },
+        {
+          "quarter": "2019-Q4",
+          "usdBillions": 3.01
+        },
+        {
+          "quarter": "2020-Q1",
+          "usdBillions": 3.11
+        },
+        {
+          "quarter": "2020-Q2",
+          "usdBillions": 3.08
+        },
+        {
+          "quarter": "2020-Q3",
+          "usdBillions": 3.87
+        },
+        {
+          "quarter": "2020-Q4",
+          "usdBillions": 4.73
+        },
+        {
+          "quarter": "2021-Q1",
+          "usdBillions": 5
+        },
+        {
+          "quarter": "2021-Q2",
+          "usdBillions": 5.66
+        },
+        {
+          "quarter": "2021-Q3",
+          "usdBillions": 6.51
+        },
+        {
+          "quarter": "2021-Q4",
+          "usdBillions": 7.1
+        },
+        {
+          "quarter": "2022-Q1",
+          "usdBillions": 7.64
+        },
+        {
+          "quarter": "2022-Q2",
+          "usdBillions": 8.29
+        },
+        {
+          "quarter": "2022-Q3",
+          "usdBillions": 6.7
+        },
+        {
+          "quarter": "2022-Q4",
+          "usdBillions": 5.93
+        },
+        {
+          "quarter": "2023-Q1",
+          "usdBillions": 6.05
+        },
+        {
+          "quarter": "2023-Q2",
+          "usdBillions": 7.19
+        },
+        {
+          "quarter": "2023-Q3",
+          "usdBillions": 13.51
+        },
+        {
+          "quarter": "2023-Q4",
+          "usdBillions": 18.12
+        },
+        {
+          "quarter": "2024-Q1",
+          "usdBillions": 22.1
+        },
+        {
+          "quarter": "2024-Q2",
+          "usdBillions": 26.04
+        },
+        {
+          "quarter": "2024-Q3",
+          "usdBillions": 30.04
+        },
+        {
+          "quarter": "2024-Q4",
+          "usdBillions": 35.08
+        },
+        {
+          "quarter": "2025-Q1",
+          "usdBillions": 39.33
+        },
+        {
+          "quarter": "2025-Q2",
+          "usdBillions": 44.06
+        },
+        {
+          "quarter": "2025-Q3",
+          "usdBillions": 46.74
+        },
+        {
+          "quarter": "2025-Q4",
+          "usdBillions": 57.01
+        },
+        {
+          "quarter": "2026-Q1",
+          "usdBillions": 68.13
+        },
+        {
+          "quarter": "2026-Q2",
+          "usdBillions": 81.61
+        },
+        {
+          "quarter": "2026-Q3",
+          "usdBillions": 96.22
+        },
+        {
+          "quarter": "2026-Q4",
+          "usdBillions": 115.84
+        }
+      ]
+    }
+  }
+}
