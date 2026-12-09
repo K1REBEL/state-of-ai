@@ -189,7 +189,6 @@ export function ResearchSection({ research, theme }: ResearchSectionProps) {
           subtitle="Annual scholarly AI publications across leading research regions (Georgetown CSET corpus)."
           sourceLabel="Our World in Data / Georgetown CSET"
           sourceUrl="https://ourworldindata.org/grapher/annual-scholarly-publications-on-artificial-intelligence"
-          dataFile="research.json"
           period={String(research.publications.latestYear)}
           controls={
             <div className="segmented" role="group" aria-label="Publications chart view">
@@ -227,7 +226,6 @@ export function ResearchSection({ research, theme }: ResearchSectionProps) {
           subtitle="Live 30-day download leaders on Hugging Face Hub—embeddings, speech, and time-series dominate raw volume."
           sourceLabel="Hugging Face Hub Public API"
           sourceUrl="https://huggingface.co/models?sort=downloads"
-          dataFile="research.json"
           period="30-day rolling"
           controls={
             <div className="segmented" role="group" aria-label="Hugging Face view mode">

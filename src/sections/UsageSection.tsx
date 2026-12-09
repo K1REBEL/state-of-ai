@@ -401,7 +401,6 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
           subtitle={`Estimated share of working-age adults using generative AI across ${usage.genaiAdoption.countryCount} countries.`}
           sourceLabel="Our World in Data / Microsoft AI Economy Institute"
           sourceUrl="https://ourworldindata.org/grapher/estimated-share-people-generative-ai"
-          dataFile="usage.json"
           period={usage.genaiAdoption.latestDate}
           controls={
             <>
@@ -454,7 +453,6 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
           subtitle="Share of surveyed organizations reporting AI adoption in at least one business function, by region."
           sourceLabel="Our World in Data / McKinsey via Stanford AI Index"
           sourceUrl="https://ourworldindata.org/grapher/share-companies-using-artificial-intelligence"
-          dataFile="usage.json"
           period={String(usage.enterpriseAdoption.latestYear)}
         >
           <EChart
@@ -472,7 +470,6 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
           subtitle={`Blended API pricing (3:1 input:output per 1M tokens) vs. context length across ${usage.openrouter.models.length} priced models.`}
           sourceLabel="OpenRouter Public Models API"
           sourceUrl="https://openrouter.ai/models"
-          dataFile="usage.json"
           period="Live catalog"
           controls={
             <div className="segmented" role="group" aria-label="Filter API model licensing">
@@ -518,7 +515,6 @@ export function UsageSection({ usage, theme }: UsageSectionProps) {
           subtitle="Monthly passenger distance traveled in driverless robotaxis reported to the California Public Utilities Commission."
           sourceLabel="Our World in Data / California PUC"
           sourceUrl="https://ourworldindata.org/grapher/passenger-kilometers-traveled-self-driving-taxis"
-          dataFile="usage.json"
           period={usage.robotaxis.latestMonth || undefined}
           controls={
             <div className="segmented" role="group" aria-label="Robotaxi chart scale">

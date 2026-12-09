@@ -8,7 +8,6 @@ interface ChartCardProps {
   subtitle: string;
   sourceLabel: string;
   sourceUrl: string;
-  dataFile?: string;
   period?: string;
   spanFull?: boolean;
   tall?: boolean;
@@ -24,7 +23,6 @@ export function ChartCard({
   subtitle,
   sourceLabel,
   sourceUrl,
-  dataFile,
   period,
   spanFull = false,
   tall = false,
@@ -59,14 +57,11 @@ export function ChartCard({
             {sourceLabel}
           </a>
         </span>
-        <span className="chart-foot-meta">
-          {period && <span>Latest: {period}</span>}
-          {dataFile && (
-            <a href={`./data/${dataFile}`} download={dataFile} title={`Download ${dataFile}`}>
-              JSON ↓
-            </a>
-          )}
-        </span>
+        {period && (
+          <span className="chart-foot-meta">
+            <span>Latest: {period}</span>
+          </span>
+        )}
       </footer>
     </article>
   );

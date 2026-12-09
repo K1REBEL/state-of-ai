@@ -395,7 +395,6 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
           subtitle={`Leading AI compute facilities from Epoch AI’s satellite and permit database (${infrastructure.dataCenters.facilityCount} sites tracked).`}
           sourceLabel="Epoch AI — AI Data Centers"
           sourceUrl="https://epoch.ai/data/ai-data-centers"
-          dataFile="infrastructure.json"
           period="Live registry"
           spanFull
           tall
@@ -443,7 +442,6 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
           subtitle="Monthly construction put-in-place expenditure on US data centers (seasonally adjusted / Census series)."
           sourceLabel="Our World in Data / US Census Bureau"
           sourceUrl="https://ourworldindata.org/grapher/monthly-spending-data-center-us"
-          dataFile="infrastructure.json"
           period={infrastructure.usConstruction.latestMonth || undefined}
         >
           <EChart
@@ -461,7 +459,6 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
           subtitle="Annual global private investment in AI companies by headquarters region (USD billions)."
           sourceLabel="Our World in Data / Quid via Stanford AI Index"
           sourceUrl="https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence"
-          dataFile="infrastructure.json"
           period={String(infrastructure.privateInvestment.latestYear)}
         >
           <EChart
@@ -479,7 +476,6 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
           subtitle="Quarterly revenue split between Data Centers & AI versus Gaming, Devices & Automotive (2018–present)."
           sourceLabel="Our World in Data / NVIDIA SEC Filings"
           sourceUrl="https://ourworldindata.org/grapher/nvidia-quarterly-revenue-segment"
-          dataFile="infrastructure.json"
           period={infrastructure.nvidiaRevenue.latestQuarter || undefined}
         >
           <EChart
@@ -497,7 +493,6 @@ export function InfraSection({ infrastructure, theme }: InfraSectionProps) {
           subtitle="Estimated percentage of total electricity demand attributable to data centers by region."
           sourceLabel="Our World in Data / IEA & Ember"
           sourceUrl="https://ourworldindata.org/grapher/data-centers-share-electricity-demand"
-          dataFile="infrastructure.json"
           period={String(infrastructure.electricityShare.latestYear)}
         >
           <EChart

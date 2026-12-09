@@ -303,7 +303,6 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
           subtitle={`Estimated training FLOP (log scale) across ${models.modelsWithCompute.toLocaleString('en-US')} notable AI systems with published or estimated compute.`}
           sourceLabel="Epoch AI — Notable AI Models"
           sourceUrl="https://epoch.ai/data/ai-models"
-          dataFile="models.json"
           period={models.latestDate}
           spanFull
           tall
@@ -379,7 +378,6 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
           subtitle="Annual count of notable AI model releases grouped by organization headquarters region (2014–present)."
           sourceLabel="Epoch AI — Notable AI Models"
           sourceUrl="https://epoch.ai/data/ai-models"
-          dataFile="models.json"
           period={models.latestDate}
         >
           <EChart
@@ -397,7 +395,6 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
           subtitle="Annual notable releases split by weight accessibility or originating institution type."
           sourceLabel="Epoch AI — Notable AI Models"
           sourceUrl="https://epoch.ai/data/ai-models"
-          dataFile="models.json"
           period={models.latestDate}
           controls={
             <div className="segmented" role="group" aria-label="Model breakdown dimension">
@@ -435,7 +432,6 @@ export function ModelsSection({ models, theme }: ModelsSectionProps) {
           subtitle="Most recently published systems with organization, domain, region, and weight access."
           sourceLabel="Epoch AI — Notable AI Models"
           sourceUrl="https://epoch.ai/data/ai-models"
-          dataFile="models.json"
           period={models.latestDate}
           spanFull
         >

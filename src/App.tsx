@@ -72,11 +72,9 @@ export function App() {
               <span>
                 {data ? `${data.manifest.sourceCount} Verified Sources` : 'Loading public sources'}
               </span>
-              <span className="hero-meta-sep" aria-hidden="true">/</span>
-              <span>100% Static · Zero Backend</span>
             </div>
             <div>
-              {data ? `Last synced: ${formatDateShort(data.manifest.generatedAt)}` : 'Syncing snapshot…'}
+              {data ? `Updated: ${formatDateShort(data.manifest.generatedAt)}` : 'Loading…'}
             </div>
           </div>
 
@@ -85,9 +83,9 @@ export function App() {
               The State of AI, <em>measured in open data.</em>
             </h1>
             <p className="hero-deck">
-              A clear, continuously refreshed dashboard consolidating public statistics on AI
-              adoption, frontier model scaling, compute infrastructure, capital flows, and
-              open-source research.
+              A clear, regularly updated dashboard consolidating public statistics on AI adoption,
+              frontier model scaling, compute infrastructure, capital flows, and open-source
+              research.
             </p>
           </div>
         </section>
@@ -106,10 +104,7 @@ export function App() {
           <div className="state-screen" role="alert">
             <h2 className="state-title">Unable to load dashboard datasets</h2>
             <p className="state-text">{error}</p>
-            <p className="state-text">
-              If running locally, execute <code>npm run fetch-data</code> to populate{' '}
-              <code>public/data/</code>.
-            </p>
+            <p className="state-text">Please refresh the page in a moment to try again.</p>
           </div>
         )}
 
@@ -133,9 +128,6 @@ export function App() {
           </div>
           <div className="footer-links">
             <a href="#sources">Data Sources</a>
-            <a href="./data/manifest.json" download="manifest.json">
-              Manifest JSON
-            </a>
             <a
               href="https://github.com/K1REBEL/state-of-ai"
               target="_blank"
